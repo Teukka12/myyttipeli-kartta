@@ -1,0 +1,4 @@
+Cozy Winter Set 1.0 . 5 November 2026
+First release (free): 24 snow props and tiles as GLB, FBX and Blender source.
+Unity 6 URP edition included: Unity/Cozy-Winter-Set-Unity6-URP-1.0.unitypackage with 24 FBX, 23 URP materials, 25 prefabs (incl. the Snowfall particle system), one 64 px texture and the WinterShowcase scene, verified in Unity 6000.6.8f1 / URP 17.6.0.
+itch.io edition . 25 November 2026: the same 24 models as 1.0, one download per format; an Unreal Engine 5.8 project was added and file metadata was cleaned.
