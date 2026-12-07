@@ -1,0 +1,3296 @@
+[gd_scene format=3 uid="uid://bhy6v5ligpgek"]
+
+[ext_resource type="PackedScene" uid="uid://bsi7lnqa7nblf" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Bare_Tree.glb" id="1_cunwi"]
+[ext_resource type="PackedScene" uid="uid://c0u86i78hlls5" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Log_Snow.glb" id="2_ae4fe"]
+[ext_resource type="PackedScene" uid="uid://dxac24g4svagx" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Pine_Tree_Large.glb" id="3_xjl7s"]
+[ext_resource type="PackedScene" uid="uid://buolic0fyjg1s" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Pine_Tree_Medium.glb" id="4_q7fx0"]
+[ext_resource type="PackedScene" uid="uid://ddtxr07pq1114" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Pine_Tree_Small.glb" id="5_qcr3x"]
+[ext_resource type="PackedScene" uid="uid://coq1n48vrd4h" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Snowball.glb" id="6_dwgod"]
+[ext_resource type="PackedScene" uid="uid://fr0y46jvfbfy" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Signpost_Snow.glb" id="7_8q70u"]
+[ext_resource type="PackedScene" uid="uid://csmvmkvp3iee6" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Snowball_Stack.glb" id="8_lhw3q"]
+[ext_resource type="PackedScene" uid="uid://b8hugq7j2nsol" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Snowman.glb" id="9_781nx"]
+[ext_resource type="PackedScene" uid="uid://btr5peyqd71xm" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Snow_Pile_Large.glb" id="10_lnu1t"]
+[ext_resource type="PackedScene" uid="uid://veemkahn5ted" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Snow_Pile_Medium.glb" id="11_rpb50"]
+[ext_resource type="PackedScene" uid="uid://dtdrkxt7j7sl7" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Snow_Pile_Small.glb" id="12_kp4d7"]
+[ext_resource type="PackedScene" uid="uid://b417557x5bi0n" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Wooden_Sled.glb" id="13_x0urm"]
+[ext_resource type="PackedScene" uid="uid://dcintcvcyodmg" path="res://Assets/Mappi/Mappi-assets/Cozy-Winter-Props-GLB-1.0/GLB/Snow_Path_1x1.glb" id="14_iiou7"]
+[ext_resource type="PackedScene" uid="uid://b3ajflj4pleb7" path="res://Assets/Mappi/Mappi-assets/StylizedWinter_FreeSampler_v1.0/StylizedWinter_FreeSampler/GLB/rock_snow_flat.glb" id="15_xjl7s"]
+[ext_resource type="PackedScene" uid="uid://ck0xstt337iyr" path="res://Assets/Mappi/Mappi-assets/StylizedWinter_FreeSampler_v1.0/StylizedWinter_FreeSampler/GLB/rock_snow_01.glb" id="16_q7fx0"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_cunwi"]
+sky_top_color = Color(0.1266208, 0.16016537, 0.2048479, 1)
+sky_horizon_color = Color(0.25747955, 0.2632776, 0.27488628, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+energy_multiplier = 0.3
+
+[sub_resource type="Sky" id="Sky_ae4fe"]
+sky_material = SubResource("ProceduralSkyMaterial_cunwi")
+
+[sub_resource type="Environment" id="Environment_xjl7s"]
+background_mode = 2
+background_energy_multiplier = 2.44
+sky = SubResource("Sky_ae4fe")
+ambient_light_color = Color(0.1955451, 0.1955451, 0.19554508, 1)
+glow_enabled = true
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hh6p0"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_hh6p0"]
+material = SubResource("StandardMaterial3D_hh6p0")
+size = Vector3(250, 1, 250)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_bpbi8"]
+data = PackedVector3Array(-125, 0.5, 125, 125, 0.5, 125, -125, -0.5, 125, 125, 0.5, 125, 125, -0.5, 125, -125, -0.5, 125, 125, 0.5, -125, -125, 0.5, -125, 125, -0.5, -125, -125, 0.5, -125, -125, -0.5, -125, 125, -0.5, -125, 125, 0.5, 125, 125, 0.5, -125, 125, -0.5, 125, 125, 0.5, -125, 125, -0.5, -125, 125, -0.5, 125, -125, 0.5, -125, -125, 0.5, 125, -125, -0.5, -125, -125, 0.5, 125, -125, -0.5, 125, -125, -0.5, -125, 125, 0.5, 125, -125, 0.5, 125, 125, 0.5, -125, -125, 0.5, 125, -125, 0.5, -125, 125, 0.5, -125, -125, -0.5, 125, 125, -0.5, 125, -125, -0.5, -125, 125, -0.5, 125, 125, -0.5, -125, -125, -0.5, -125)
+
+[node name="Forrest" type="Node3D" unique_id=1181784870]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1988763318]
+environment = SubResource("Environment_xjl7s")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1280508643]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+visible = false
+shadow_enabled = true
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1939727078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.2417, 0, 24.95166)
+mesh = SubResource("BoxMesh_hh6p0")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=1451093738]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D" unique_id=714267239]
+shape = SubResource("ConcavePolygonShape3D_bpbi8")
+
+[node name="Bare_Tree2" parent="." unique_id=1925275343 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -7.228157, -1.9073486e-06, 6.4994965)
+
+[node name="Bare_Tree3" parent="." unique_id=917193539 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 4.887022, -1.9073486e-06, 9.993721)
+
+[node name="Bare_Tree9" parent="." unique_id=2113761438 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -16.80455, -1.9073486e-06, -17.910753)
+
+[node name="Bare_Tree12" parent="." unique_id=2125862139 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -11.3053, -1.9073486e-06, -47.98565)
+
+[node name="Bare_Tree11" parent="." unique_id=276624304 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -43.703373, -1.9073486e-06, -24.060843)
+
+[node name="Bare_Tree10" parent="." unique_id=1838708577 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 15.026465, -1.9073486e-06, -0.33694363)
+
+[node name="Bare_Tree4" parent="." unique_id=270762331 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -28.117115, 0.04347515, 21.668015)
+
+[node name="Bare_Tree54" parent="." unique_id=1209772590 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 99.98651, -1.9073486e-06, -39.044086)
+
+[node name="Bare_Tree64" parent="." unique_id=601432275 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 87.89148, -1.9073486e-06, -39.044086)
+
+[node name="Bare_Tree65" parent="." unique_id=1156814015 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 68.334625, -1.9073486e-06, -39.044086)
+
+[node name="Bare_Tree66" parent="." unique_id=346498717 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 68.334625, -1.9073486e-06, -53.786594)
+
+[node name="Bare_Tree55" parent="." unique_id=580414729 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 112.10169, -1.9073486e-06, -35.549862)
+
+[node name="Bare_Tree56" parent="." unique_id=736969071 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 90.41012, -1.9073486e-06, -63.454334)
+
+[node name="Bare_Tree57" parent="." unique_id=327393831 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 95.90937, -1.9073486e-06, -93.529236)
+
+[node name="Bare_Tree58" parent="." unique_id=741609923 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 63.511295, -1.9073486e-06, -69.60443)
+
+[node name="Bare_Tree59" parent="." unique_id=1070811857 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 122.241135, -1.9073486e-06, -45.880527)
+
+[node name="Bare_Tree60" parent="." unique_id=851665550 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 79.09755, 0.04347515, -23.875568)
+
+[node name="Bare_Tree5" parent="." unique_id=1254657861 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -19.595352, -1.9073486e-06, 26.832092)
+
+[node name="Bare_Tree6" parent="." unique_id=215522211 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -11.947773, -1.9073486e-06, 22.41227)
+
+[node name="Bare_Tree7" parent="." unique_id=1159390768 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -14.872986, 0.19647312, 13.748735)
+
+[node name="Bare_Tree8" parent="." unique_id=896183838 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -0.57460785, 0.2129507, 28.470793)
+
+[node name="Log_Snow2" parent="." unique_id=58961985 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -4.44283, 0.47499275, 22.186087)
+
+[node name="Log_Snow3" parent="." unique_id=729903491 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -4.44283, 0.47499275, 22.186087)
+
+[node name="Log_Snow4" parent="." unique_id=1574826786 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 4.578972, 0.47499275, -17.866968)
+
+[node name="Log_Snow8" parent="." unique_id=763799733 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -5.0209427, 0.47499275, -41.890766)
+
+[node name="Log_Snow9" parent="." unique_id=756224404 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -43.118614, 0.47499275, 33.78148)
+
+[node name="Log_Snow10" parent="." unique_id=1792295255 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -33.34372, 0.47499275, -25.807266)
+
+[node name="Log_Snow7" parent="." unique_id=1253329814 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -28.644243, 0.47499275, 10.038)
+
+[node name="Log_Snow6" parent="." unique_id=487403308 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 19.89697, 0.47499275, -31.917912)
+
+[node name="Log_Snow5" parent="." unique_id=1206713608 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 14.701545, 0.47499275, 37.206253)
+
+[node name="Pine_Tree_Large2" parent="." unique_id=1474638518 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 10.584874, 0.4552269, -38.547455)
+
+[node name="Pine_Tree_Large11" parent="." unique_id=1635402938 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 43.043022, 0.4552269, -41.24199)
+
+[node name="Pine_Tree_Large3" parent="." unique_id=453652784 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -38.321358, 0.4552269, -32.596703)
+
+[node name="Pine_Tree_Large9" parent="." unique_id=1662179697 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -33.872814, 0.4552269, -10.236223)
+
+[node name="Pine_Tree_Large17" parent="." unique_id=272255651 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 129.95956, 0.4552269, -63.08119)
+
+[node name="Pine_Tree_Large18" parent="." unique_id=1077543350 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 48.595177, 0.4552269, -54.4359)
+
+[node name="Pine_Tree_Large19" parent="." unique_id=591831209 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 53.04372, 0.4552269, -32.075424)
+
+[node name="Pine_Tree_Large10" parent="." unique_id=681265436 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -39.858856, 0.4552269, 7.670788)
+
+[node name="Pine_Tree_Large12" parent="." unique_id=1386738390 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -68.42346, 0.4552269, 47.402657)
+
+[node name="Pine_Tree_Large13" parent="." unique_id=552761344 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -63.974922, 0.4552269, 69.76314)
+
+[node name="Pine_Tree_Large14" parent="." unique_id=204392507 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -69.96097, 0.4552269, 87.67014)
+
+[node name="Pine_Tree_Large4" parent="." unique_id=507106021 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -18.500977, 0.4552269, -3.8756638)
+
+[node name="Pine_Tree_Large5" parent="." unique_id=120832605 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -6.4512854, 0.4552269, -28.718416)
+
+[node name="Pine_Tree_Large6" parent="." unique_id=1855146194 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 24.94851, 0.4552269, -3.8756638)
+
+[node name="Pine_Tree_Large7" parent="." unique_id=1219990470 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 1.1722689, 0.4552269, -3.8756638)
+
+[node name="Pine_Tree_Large8" parent="." unique_id=1081442904 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 17.653137, 0.4552269, -18.470684)
+
+[node name="Pine_Tree_Medium2" parent="." unique_id=747336285 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 11.794496, 0, 27.424934)
+
+[node name="Pine_Tree_Medium3" parent="." unique_id=1957911509 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 21.563488, 0, 16.29853)
+
+[node name="Pine_Tree_Medium4" parent="." unique_id=416884168 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 36.469852, 0, 29.742027)
+
+[node name="Pine_Tree_Medium5" parent="." unique_id=533001686 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 6.99067, 0, 43.536194)
+
+[node name="Pine_Tree_Medium7" parent="." unique_id=1005189235 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -6.237891, 0, 37.42393)
+
+[node name="Pine_Tree_Medium8" parent="." unique_id=1891101590 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -6.237891, 0, 37.42393)
+
+[node name="Pine_Tree_Medium9" parent="." unique_id=1346350500 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -6.237891, 0, 37.42393)
+
+[node name="Pine_Tree_Medium10" parent="." unique_id=1499169610 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -6.237891, 0, 37.42393)
+
+[node name="Pine_Tree_Medium11" parent="." unique_id=319945576 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -9.688922, 0, 47.684036)
+
+[node name="Pine_Tree_Medium12" parent="." unique_id=234066264 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0.99089336, 0, 56.065857)
+
+[node name="Pine_Tree_Medium13" parent="." unique_id=860195528 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -6.237891, 0, 37.42393)
+
+[node name="Pine_Tree_Medium14" parent="." unique_id=1878411541 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 9.9919615, 0, 79.604004)
+
+[node name="Pine_Tree_Medium15" parent="." unique_id=1755096022 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 16.975655, 0, 57.918316)
+
+[node name="Pine_Tree_Medium16" parent="." unique_id=1505212835 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -8.700381, 0, 83.33498)
+
+[node name="Pine_Tree_Medium17" parent="." unique_id=1055635081 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -32.801064, 0, 49.53021)
+
+[node name="Pine_Tree_Medium20" parent="." unique_id=1024595636 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -32.801064, 0, 61.19168)
+
+[node name="Pine_Tree_Medium21" parent="." unique_id=1012877910 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -10.59297, 0, 61.19168)
+
+[node name="Pine_Tree_Medium18" parent="." unique_id=804260039 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 1.613286, 0, 69.34364)
+
+[node name="Pine_Tree_Medium19" parent="." unique_id=255765346 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -19.438465, 0, 69.59649)
+
+[node name="Pine_Tree_Medium35" parent="." unique_id=1245810234 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -19.438465, 0, 84.12837)
+
+[node name="Pine_Tree_Medium36" parent="." unique_id=266301899 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -31.840471, 0, 73.4782)
+
+[node name="Pine_Tree_Medium6" parent="." unique_id=490504783 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -17.64391, 0, 39.08191)
+
+[node name="Pine_Tree_Small2" parent="." unique_id=1912975216 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 22.89818, 0, 28.227716)
+
+[node name="Pine_Tree_Small3" parent="." unique_id=971173128 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 9.225752, 0, 15.151419)
+
+[node name="Pine_Tree_Small8" parent="." unique_id=1278887331 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -37.08423, 0, 21.022575)
+
+[node name="Pine_Tree_Small9" parent="." unique_id=475462858 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -46.06249, 0, 43.1465)
+
+[node name="Pine_Tree_Small10" parent="." unique_id=1817280124 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -31.458813, 0, 39.32499)
+
+[node name="Pine_Tree_Small4" parent="." unique_id=1666954557 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 30.8868, 0, 19.450325)
+
+[node name="Pine_Tree_Small5" parent="." unique_id=800106561 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 22.89818, 0, 41.2812)
+
+[node name="Pine_Tree_Small6" parent="." unique_id=414140413 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 22.89818, 0, 5.427685)
+
+[node name="Pine_Tree_Small12" parent="." unique_id=219001544 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 40.871025, 0, -4.804392)
+
+[node name="Pine_Tree_Small7" parent="." unique_id=1254346334 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 32.828423, 0, -17.127207)
+
+[node name="Pine_Tree_Small13" parent="." unique_id=1992051839 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 60.34899, 0, 32.92033)
+
+[node name="Pine_Tree_Small14" parent="." unique_id=1119212435 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.360367, 0, 54.751205)
+
+[node name="Pine_Tree_Small15" parent="." unique_id=895337578 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 52.360367, 0, 18.89769)
+
+[node name="Pine_Tree_Small16" parent="." unique_id=141230910 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 70.33321, 0, 8.665613)
+
+[node name="Pine_Tree_Small17" parent="." unique_id=1987895284 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 62.29061, 0, -3.6572018)
+
+[node name="Pine_Tree_Small11" parent="." unique_id=1140586860 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 28.858196, 0, -27.361355)
+
+[node name="Snowball2" parent="." unique_id=1110504438 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -26.208048, 0.4993043, -44.841583)
+
+[node name="Snowball3" parent="." unique_id=209520173 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -1.6446304, 0.4993043, -44.841583)
+
+[node name="Snowball5" parent="." unique_id=882535934 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -45.28363, 0.4993043, -42.378677)
+
+[node name="Snowball6" parent="." unique_id=1030152149 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -26.208048, 0.4993043, -38.017124)
+
+[node name="Snowball7" parent="." unique_id=1973490345 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 39.97442, 0.4993043, -45.885365)
+
+[node name="Snowball15" parent="." unique_id=806700030 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 15.983601, 0.4993043, -28.336891)
+
+[node name="Snowball16" parent="." unique_id=1988558023 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 30.556025, 0.4993043, -38.458893)
+
+[node name="Snowball17" parent="." unique_id=834831377 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 25.185518, 0.4993043, -45.885365)
+
+[node name="Snowball18" parent="." unique_id=1121647037 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 36.150322, 0.4993043, -28.244408)
+
+[node name="Snowball8" parent="." unique_id=875336312 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -8.367731, 0.4993043, -48.160946)
+
+[node name="Snowball9" parent="." unique_id=882566432 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -34.393147, 0.4993043, -48.565628)
+
+[node name="Snowball10" parent="." unique_id=2117072889 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -10.659708, 0.4993043, -22.201115)
+
+[node name="Snowball11" parent="." unique_id=177798845 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -24.704279, 0.4993043, -18.188705)
+
+[node name="Snowball12" parent="." unique_id=1195237111 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -15.329087, 0.4993043, -44.841583)
+
+[node name="Snowball13" parent="." unique_id=1342349812 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -35.740326, 0.4993043, -37.19539)
+
+[node name="Snowball14" parent="." unique_id=823200081 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -21.068573, 0.4993043, -32.817383)
+
+[node name="Signpost_Snow2" parent="." unique_id=669156852 instance=ExtResource("7_8q70u")]
+transform = Transform3D(-0.3092816, 0, 2.4807954, 0, 2.5000002, 0, -2.4807954, 0, -0.3092816, 0.49012852, -1.9073486e-06, 5.6318216)
+
+[node name="Snowball_Stack2" parent="." unique_id=1773671226 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -1.8279495, 0.49091214, 7.6814785)
+
+[node name="Snowball_Stack3" parent="." unique_id=1944984896 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 28.415745, 0.49091214, 8.372319)
+
+[node name="Snowball_Stack4" parent="." unique_id=1018694947 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -21.141836, 0.49091214, -1.4799786)
+
+[node name="Snowball_Stack5" parent="." unique_id=1425102993 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 4.590714, 0.49091214, 29.824522)
+
+[node name="Snowball_Stack6" parent="." unique_id=1882504505 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -8.539565, 0.49091214, 21.128397)
+
+[node name="Snowman2" parent="." unique_id=1976288628 instance=ExtResource("9_781nx")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -9.319342, 0.50568527, 26.815083)
+
+[node name="Snowman3" parent="." unique_id=1224156214 instance=ExtResource("9_781nx")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 38.648804, 0.50568527, 42.909786)
+
+[node name="Snowman4" parent="." unique_id=1420374694 instance=ExtResource("9_781nx")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -27.041649, 0.50568527, -14.834759)
+
+[node name="Snowman5" parent="." unique_id=185744226 instance=ExtResource("9_781nx")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -7.392086, 0.50568527, -15.664978)
+
+[node name="Snow_Pile_Large2" parent="." unique_id=2052833081 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.876484, 0.48979425, 46.603966)
+
+[node name="Snow_Pile_Large13" parent="." unique_id=1590437292 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.636215, 0.48979425, 37.382828)
+
+[node name="Snow_Pile_Large14" parent="." unique_id=1674974476 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -41.201893, 0.48979425, -43.23664)
+
+[node name="Snow_Pile_Large16" parent="." unique_id=2029184594 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.524086, 0.48979425, 21.188454)
+
+[node name="Snow_Pile_Large18" parent="." unique_id=1353842925 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.524086, 0.48979425, -3.6814156)
+
+[node name="Snow_Pile_Large17" parent="." unique_id=1659820804 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.553383, 0.48979425, -20.451138)
+
+[node name="Snow_Pile_Large15" parent="." unique_id=1318485579 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.28528, 0.48979425, 41.03865)
+
+[node name="Snow_Pile_Large3" parent="." unique_id=755991734 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.68714, 0.48979425, 21.584963)
+
+[node name="Snow_Pile_Large4" parent="." unique_id=2002935993 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.9285927, 0.48979425, 6.1007366)
+
+[node name="Snow_Pile_Large5" parent="." unique_id=92506334 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.644287, 0.48979425, -33.70499)
+
+[node name="Snow_Pile_Large6" parent="." unique_id=1058688742 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.8814583, 0.48979425, -14.691389)
+
+[node name="Snow_Pile_Large7" parent="." unique_id=1117054922 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.123497, 0.48979425, 16.113855)
+
+[node name="Snow_Pile_Large8" parent="." unique_id=1560549269 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.68185, 0.48979425, -8.966175)
+
+[node name="Snow_Pile_Large9" parent="." unique_id=1555919157 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.437115, 0.48979425, -6.5523376)
+
+[node name="Snow_Pile_Large10" parent="." unique_id=1117057372 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.014763, 0.48979425, 10.089321)
+
+[node name="Snow_Pile_Large11" parent="." unique_id=50857635 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.49478, 0.48979425, 30.61821)
+
+[node name="Snow_Pile_Large12" parent="." unique_id=1519615891 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.437912, 0.48979425, 39.253338)
+
+[node name="Snow_Pile_Medium2" parent="." unique_id=1730508123 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.69144, 0.50872636, -23.267666)
+
+[node name="Snow_Pile_Medium3" parent="." unique_id=951222846 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.050274, 0.50872636, -24.385107)
+
+[node name="Snow_Pile_Medium10" parent="." unique_id=1016366465 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9697609, 0.50872636, -47.363297)
+
+[node name="Snow_Pile_Medium11" parent="." unique_id=1835658027 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.756798, 0.50872636, -42.238365)
+
+[node name="Snow_Pile_Medium4" parent="." unique_id=165312894 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.955696, 0.50872636, 2.8747454)
+
+[node name="Snow_Pile_Medium5" parent="." unique_id=1574849049 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.58784, 0.50872636, 36.43721)
+
+[node name="Snow_Pile_Medium6" parent="." unique_id=1076161159 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3927956, 0.50872636, 1.0351238)
+
+[node name="Snow_Pile_Medium7" parent="." unique_id=914713461 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44.09905, 0.50872636, 8.016644)
+
+[node name="Snow_Pile_Medium8" parent="." unique_id=427153184 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.013264, 0.50872636, 20.645119)
+
+[node name="Snow_Pile_Medium9" parent="." unique_id=953102524 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.138535, 0.50872636, 1.1274266)
+
+[node name="Snow_Pile_Small2" parent="." unique_id=1058123525 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.47529, 0.5002066, 14.51507)
+
+[node name="Snow_Pile_Small3" parent="." unique_id=110934337 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.47529, 0.5002066, 14.51507)
+
+[node name="Snow_Pile_Small4" parent="." unique_id=259819563 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.077835, 0.5002066, 38.22848)
+
+[node name="Snow_Pile_Small7" parent="." unique_id=889253000 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5303726, 0.5002066, 46.636246)
+
+[node name="Snow_Pile_Small8" parent="." unique_id=1695296764 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.313452, 0.5002066, 42.148296)
+
+[node name="Snow_Pile_Small9" parent="." unique_id=1638299844 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30.513786, 0.5002066, 44.570927)
+
+[node name="Snow_Pile_Small5" parent="." unique_id=1497914951 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 28.463104, 0.5002066, 28.920855)
+
+[node name="Snow_Pile_Small6" parent="." unique_id=1640172426 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.169533, 0.5002066, 14.51507)
+
+[node name="Wooden_Sled2" parent="." unique_id=1842636665 instance=ExtResource("13_x0urm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.274464, 0.50563455, -16.396364)
+
+[node name="Wooden_Sled3" parent="." unique_id=13107758 instance=ExtResource("13_x0urm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.32868, 0.50563455, 47.15625)
+
+[node name="Snow_Path_1x12" parent="." unique_id=889412941 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.081181, 0.4678228, 20.180254)
+
+[node name="Snow_Path_1x13" parent="." unique_id=1326630136 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.771256, 0.4678228, 40.47931)
+
+[node name="Snow_Path_1x14" parent="." unique_id=1253924413 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.014141, 0.4678228, -30.180164)
+
+[node name="Bare_Tree61" parent="." unique_id=269381196 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -39.521107, -1.9073486e-06, -68.093216)
+
+[node name="Bare_Tree62" parent="." unique_id=814962693 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -66.41994, -1.9073486e-06, -74.24332)
+
+[node name="Log_Snow18" parent="." unique_id=1652323485 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -18.137587, 0.47499275, -68.04944)
+
+[node name="Log_Snow19" parent="." unique_id=1036752111 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -27.7375, 0.47499275, -92.07324)
+
+[node name="Log_Snow20" parent="." unique_id=240774303 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -56.060276, 0.47499275, -75.98973)
+
+[node name="Log_Snow21" parent="." unique_id=364986811 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -51.3608, 0.47499275, -40.144466)
+
+[node name="Log_Snow22" parent="." unique_id=17397427 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -2.8195877, 0.47499275, -82.10039)
+
+[node name="Pine_Tree_Large20" parent="." unique_id=581445067 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -12.131683, 0.4552269, -88.72992)
+
+[node name="Pine_Tree_Large21" parent="." unique_id=490132660 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 20.326464, 0.4552269, -91.42445)
+
+[node name="Pine_Tree_Large26" parent="." unique_id=1053429547 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 34.883987, 0.4552269, -77.42361)
+
+[node name="Pine_Tree_Large27" parent="." unique_id=1912635024 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 50.49607, 0.4552269, -91.42445)
+
+[node name="Pine_Tree_Large22" parent="." unique_id=1668295594 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -61.037914, 0.4552269, -82.779175)
+
+[node name="Pine_Tree_Large23" parent="." unique_id=1593604058 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -56.589375, 0.4552269, -60.41869)
+
+[node name="Pine_Tree_Large24" parent="." unique_id=1442005079 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -29.167843, 0.4552269, -78.90088)
+
+[node name="Pine_Tree_Large25" parent="." unique_id=1078400144 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -5.0634212, 0.4552269, -68.65315)
+
+[node name="Pine_Tree_Small19" parent="." unique_id=585811864 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 18.154467, 0, -54.98686)
+
+[node name="Pine_Tree_Small20" parent="." unique_id=1566048563 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 10.111864, 0, -67.30968)
+
+[node name="Pine_Tree_Small21" parent="." unique_id=661737193 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 6.141638, 0, -77.54382)
+
+[node name="Snowball4" parent="." unique_id=993386144 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -48.924606, 0.4993043, -95.02405)
+
+[node name="Snowball19" parent="." unique_id=418059091 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -24.361189, 0.4993043, -95.02405)
+
+[node name="Snowball20" parent="." unique_id=1008077993 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -48.924606, 0.4993043, -88.1996)
+
+[node name="Snowball21" parent="." unique_id=1562824905 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 17.25786, 0.4993043, -96.06784)
+
+[node name="Snowball22" parent="." unique_id=1388197420 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -6.732958, 0.4993043, -78.51936)
+
+[node name="Snowball23" parent="." unique_id=2146350102 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 7.839466, 0.4993043, -88.64136)
+
+[node name="Snowball24" parent="." unique_id=1443305728 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 2.4689598, 0.4993043, -96.06784)
+
+[node name="Snowball25" parent="." unique_id=1341109908 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 13.4337635, 0.4993043, -78.42688)
+
+[node name="Snowball26" parent="." unique_id=964017814 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -31.08429, 0.4993043, -98.343414)
+
+[node name="Snowball27" parent="." unique_id=774948070 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -33.376266, 0.4993043, -72.38359)
+
+[node name="Snowball28" parent="." unique_id=1890292227 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -47.420837, 0.4993043, -68.37117)
+
+[node name="Snowball29" parent="." unique_id=1447554045 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -38.045647, 0.4993043, -95.02405)
+
+[node name="Snowball30" parent="." unique_id=318334315 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -58.456882, 0.4993043, -87.37785)
+
+[node name="Snowball31" parent="." unique_id=292650549 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -43.78513, 0.4993043, -82.99985)
+
+[node name="Signpost_Snow3" parent="." unique_id=1129971734 instance=ExtResource("7_8q70u")]
+transform = Transform3D(-0.3092816, 0, 2.4807954, 0, 2.5000002, 0, -2.4807954, 0, -0.3092816, -22.226429, -1.9073486e-06, -44.550648)
+
+[node name="Snowball_Stack22" parent="." unique_id=2018064617 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -24.544508, 0.49091214, -42.500988)
+
+[node name="Snowball_Stack23" parent="." unique_id=1446233878 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -43.858395, 0.49091214, -51.66245)
+
+[node name="Snowman7" parent="." unique_id=710569920 instance=ExtResource("9_781nx")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -49.758205, 0.50568527, -65.01723)
+
+[node name="Snowman8" parent="." unique_id=397553629 instance=ExtResource("9_781nx")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -30.108646, 0.50568527, -65.84744)
+
+[node name="Snow_Pile_Large39" parent="." unique_id=1247976502 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -66.24065, 0.48979425, -53.863884)
+
+[node name="Snow_Pile_Large40" parent="." unique_id=1899553413 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -57.26994, 0.48979425, -70.633606)
+
+[node name="Snow_Pile_Large41" parent="." unique_id=229196511 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.787966, 0.48979425, -44.08173)
+
+[node name="Snow_Pile_Large42" parent="." unique_id=758154012 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.927729, 0.48979425, -83.88747)
+
+[node name="Snow_Pile_Large43" parent="." unique_id=721622280 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16.8351, 0.48979425, -64.873856)
+
+[node name="Snow_Pile_Large44" parent="." unique_id=2000846258 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.840054, 0.48979425, -34.068615)
+
+[node name="Snow_Pile_Large45" parent="." unique_id=2124372104 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.965292, 0.48979425, -59.148643)
+
+[node name="Snow_Pile_Large46" parent="." unique_id=242807494 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.720556, 0.48979425, -56.734806)
+
+[node name="Snow_Pile_Medium24" parent="." unique_id=1966822604 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -39.408, 0.50872636, -73.450134)
+
+[node name="Snow_Pile_Medium25" parent="." unique_id=1393227780 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.333715, 0.50872636, -74.56758)
+
+[node name="Snow_Pile_Medium26" parent="." unique_id=1301126195 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -23.68632, 0.50872636, -97.54576)
+
+[node name="Snow_Pile_Medium27" parent="." unique_id=927660737 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9597607, 0.50872636, -92.42084)
+
+[node name="Snow_Pile_Medium28" parent="." unique_id=2087428712 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.239138, 0.50872636, -47.307724)
+
+[node name="Snow_Pile_Medium29" parent="." unique_id=445593249 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -24.109354, 0.50872636, -49.147343)
+
+[node name="Snow_Pile_Medium30" parent="." unique_id=1743142418 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.421976, 0.50872636, -49.055042)
+
+[node name="Snowball32" parent="." unique_id=2022892891 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 86.76633, 0.4993043, -54.87051)
+
+[node name="Pine_Tree_Small22" parent="." unique_id=117388537 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 79.735275, 0, -63.972004)
+
+[node name="Pine_Tree_Small23" parent="." unique_id=1250224250 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 71.69267, 0, -76.294815)
+
+[node name="Pine_Tree_Small24" parent="." unique_id=769937038 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 67.72245, 0, -86.52896)
+
+[node name="Snowball33" parent="." unique_id=1829165468 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 69.42028, 0.4993043, -97.626495)
+
+[node name="Snowball34" parent="." unique_id=573033685 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 75.01457, 0.4993043, -87.41202)
+
+[node name="Snow_Pile_Large49" parent="." unique_id=1531295632 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 78.508545, 0.48979425, -92.872604)
+
+[node name="Snow_Pile_Large50" parent="." unique_id=162478493 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 69.546104, 0.48979425, -68.13379)
+
+[node name="Snow_Pile_Large51" parent="." unique_id=843141739 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 85.30138, 0.48979425, -65.719955)
+
+[node name="Snow_Pile_Medium31" parent="." unique_id=1769862130 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80.914536, 0.50872636, -83.55272)
+
+[node name="Snow_Pile_Medium32" parent="." unique_id=1987834350 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 78.00279, 0.50872636, -58.040188)
+
+[node name="Wooden_Sled4" parent="." unique_id=1998842119 instance=ExtResource("13_x0urm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -62.991024, 0.50563455, -66.57883)
+
+[node name="Snow_Path_1x37" parent="." unique_id=954333885 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.7024174, 0.4678228, -80.36264)
+
+[node name="Snow_Path_1x15" parent="." unique_id=552739841 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26.819477, 0.4678228, 42.55177)
+
+[node name="Snow_Path_1x16" parent="." unique_id=974864257 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6956754, 0.4678228, 39.92319)
+
+[node name="Snow_Path_1x17" parent="." unique_id=1645287082 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.5270653, 0.4678228, 46.06021)
+
+[node name="Bare_Tree50" parent="." unique_id=110076069 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 64.61391, 0.04347515, 21.668015)
+
+[node name="Bare_Tree51" parent="." unique_id=653521785 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 73.135666, -1.9073486e-06, 26.832092)
+
+[node name="Bare_Tree52" parent="." unique_id=12374246 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 80.78325, -1.9073486e-06, 22.41227)
+
+[node name="Bare_Tree53" parent="." unique_id=1787500912 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 77.85803, 0.19647312, 13.748735)
+
+[node name="Log_Snow15" parent="." unique_id=781754811 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 88.288185, 0.47499275, 22.186087)
+
+[node name="Log_Snow16" parent="." unique_id=666331932 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 88.288185, 0.47499275, 22.186087)
+
+[node name="Log_Snow17" parent="." unique_id=42760661 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 64.08678, 0.47499275, 10.038)
+
+[node name="Pine_Tree_Medium53" parent="." unique_id=1120337851 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 86.493126, 0, 37.42393)
+
+[node name="Pine_Tree_Medium54" parent="." unique_id=1508042535 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 86.493126, 0, 37.42393)
+
+[node name="Pine_Tree_Medium55" parent="." unique_id=1375808348 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 86.493126, 0, 37.42393)
+
+[node name="Pine_Tree_Medium56" parent="." unique_id=586995928 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 86.493126, 0, 37.42393)
+
+[node name="Pine_Tree_Medium57" parent="." unique_id=1084192384 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 86.493126, 0, 37.42393)
+
+[node name="Pine_Tree_Medium102" parent="." unique_id=14173393 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 100.2149, 0, 37.42393)
+
+[node name="Pine_Tree_Medium103" parent="." unique_id=1915347392 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 100.2149, 0, 56.45754)
+
+[node name="Snowball_Stack17" parent="." unique_id=235671493 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 90.90307, 0.49091214, 7.6814785)
+
+[node name="Snowball_Stack18" parent="." unique_id=432521617 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 97.32173, 0.49091214, 29.824522)
+
+[node name="Snowball_Stack19" parent="." unique_id=1704332128 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 84.19145, 0.49091214, 21.128397)
+
+[node name="Snowman6" parent="." unique_id=1725708096 instance=ExtResource("9_781nx")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 83.411674, 0.50568527, 26.815083)
+
+[node name="Snow_Pile_Large35" parent="." unique_id=468407687 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 62.60752, 0.48979425, 16.113855)
+
+[node name="Snow_Pile_Small20" parent="." unique_id=1814611584 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 81.417564, 0.5002066, 42.148296)
+
+[node name="Snow_Path_1x29" parent="." unique_id=589837887 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 94.8122, 0.4678228, 20.180254)
+
+[node name="Snow_Path_1x30" parent="." unique_id=2075766756 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 77.95976, 0.4678228, 40.47931)
+
+[node name="Snow_Path_1x31" parent="." unique_id=606320892 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 92.03534, 0.4678228, 39.92319)
+
+[node name="Snow_Path_1x32" parent="." unique_id=90741056 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 88.20395, 0.4678228, 46.06021)
+
+[node name="rock_snow_flat2" parent="." unique_id=414652119 instance=ExtResource("15_xjl7s")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.311794, 0.3740015, 49.74978)
+
+[node name="rock_snow_012" parent="." unique_id=1818262262 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.554813, 0, 44.381687)
+
+[node name="rock_snow_013" parent="." unique_id=174140655 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 52.333057, 0, 13.737501)
+
+[node name="rock_snow_014" parent="." unique_id=64725063 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.202282, 0, 51.69368)
+
+[node name="Log_Snow11" parent="." unique_id=1388832543 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -7.2435694, 0.47499275, 70.575)
+
+[node name="Log_Snow12" parent="." unique_id=1062139485 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, -7.2435694, 0.47499275, 70.575)
+
+[node name="Pine_Tree_Medium22" parent="." unique_id=1125725359 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 4.189931, 0, 91.9251)
+
+[node name="Pine_Tree_Medium23" parent="." unique_id=1573732493 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -1.8098459, 0, 104.454765)
+
+[node name="Pine_Tree_Medium24" parent="." unique_id=1485383213 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -11.501121, 0, 131.72388)
+
+[node name="Pine_Tree_Medium25" parent="." unique_id=1179205360 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -35.601803, 0, 109.58059)
+
+[node name="Pine_Tree_Large15" parent="." unique_id=1301658755 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 73.0145, 0.4552269, -3.8756638)
+
+[node name="Pine_Tree_Large28" parent="." unique_id=977242884 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 90.48437, 0.4552269, -3.8756638)
+
+[node name="Pine_Tree_Large16" parent="." unique_id=11903702 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 65.71913, 0.4552269, -18.470684)
+
+[node name="Pine_Tree_Medium38" parent="." unique_id=1199784232 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 36.564873, 0, 131.72388)
+
+[node name="Pine_Tree_Medium39" parent="." unique_id=1262211074 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 12.464191, 0, 109.58059)
+
+[node name="Pine_Tree_Medium26" parent="." unique_id=1047034912 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -13.393709, 0, 109.58059)
+
+[node name="Pine_Tree_Medium27" parent="." unique_id=664433754 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -1.1874533, 0, 117.73255)
+
+[node name="Pine_Tree_Medium28" parent="." unique_id=554277866 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -22.239204, 0, 117.9854)
+
+[node name="Pine_Tree_Medium79" parent="." unique_id=1550669257 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -54.508812, 0, 96.35264)
+
+[node name="Pine_Tree_Medium80" parent="." unique_id=678183670 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -45.854706, 0, 117.9854)
+
+[node name="Pine_Tree_Medium81" parent="." unique_id=906836327 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -56.440033, 0, 109.58059)
+
+[node name="Pine_Tree_Medium82" parent="." unique_id=1143773826 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -65.28552, 0, 117.9854)
+
+[node name="Pine_Tree_Medium29" parent="." unique_id=1538873068 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -26.836014, 0, 97.12597)
+
+[node name="Pine_Tree_Medium30" parent="." unique_id=380898665 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -50.9367, 0, 74.98268)
+
+[node name="Pine_Tree_Medium31" parent="." unique_id=1271622898 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -37.574097, 0, 83.38749)
+
+[node name="Pine_Tree_Medium32" parent="." unique_id=138460567 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -45.81856, 0, 59.17388)
+
+[node name="Pine_Tree_Medium37" parent="." unique_id=133732351 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -60.672234, 0, 58.145668)
+
+[node name="Pine_Tree_Medium33" parent="." unique_id=546792542 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -69.91925, 0, 37.030594)
+
+[node name="Pine_Tree_Medium34" parent="." unique_id=709865612 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -56.556644, 0, 45.435402)
+
+[node name="Snowball_Stack13" parent="." unique_id=1265756467 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 1.7899747, 0.49091214, 78.21343)
+
+[node name="Snowball_Stack14" parent="." unique_id=1660582980 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -11.340304, 0.49091214, 69.5173)
+
+[node name="Snow_Pile_Large27" parent="." unique_id=1734936756 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -20.677223, 0.48979425, 94.992874)
+
+[node name="Snow_Pile_Large28" parent="." unique_id=1761258134 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -27.436954, 0.48979425, 85.771736)
+
+[node name="Snow_Pile_Large29" parent="." unique_id=1866999322 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -42.086018, 0.48979425, 89.42756)
+
+[node name="Snow_Pile_Small10" parent="." unique_id=1160929190 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48.878574, 0.5002066, 86.617386)
+
+[node name="Pine_Tree_Medium83" parent="." unique_id=1936850478 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -59.262054, 0, 133.81155)
+
+[node name="Pine_Tree_Medium85" parent="." unique_id=32329611 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -44.39721, 0, 133.81155)
+
+[node name="Pine_Tree_Medium86" parent="." unique_id=1113521003 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -24.925709, 0, 133.81155)
+
+[node name="Pine_Tree_Medium84" parent="." unique_id=1361377687 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -69.49675, 0, 142.21637)
+
+[node name="Pine_Tree_Medium87" parent="." unique_id=1444173557 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -34.529324, 0, 142.21637)
+
+[node name="Pine_Tree_Medium88" parent="." unique_id=1775683236 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0.8428421, 0, 142.21637)
+
+[node name="Pine_Tree_Medium89" parent="." unique_id=1955640672 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 9.2267, 0, 125.22443)
+
+[node name="Pine_Tree_Medium90" parent="." unique_id=1891234433 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 28.602814, 0, 139.71056)
+
+[node name="Snow_Pile_Large55" parent="." unique_id=1479808973 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -65.74627, 0.48979425, 113.65853)
+
+[node name="Snow_Pile_Small31" parent="." unique_id=1810189067 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -72.538826, 0.5002066, 110.84836)
+
+[node name="Snow_Pile_Small11" parent="." unique_id=1467817405 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.331112, 0.5002066, 95.025154)
+
+[node name="Snow_Pile_Small12" parent="." unique_id=115548462 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.114191, 0.5002066, 90.5372)
+
+[node name="Snow_Pile_Small13" parent="." unique_id=1723620946 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -33.314526, 0.5002066, 92.95984)
+
+[node name="Snow_Path_1x18" parent="." unique_id=1103729538 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.71955824, 0.4678228, 68.56916)
+
+[node name="Snow_Path_1x19" parent="." unique_id=1353349274 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.571995, 0.4678228, 88.86822)
+
+[node name="Snow_Path_1x20" parent="." unique_id=1412564833 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -29.620216, 0.4678228, 90.940674)
+
+[node name="Pine_Tree_Medium69" parent="." unique_id=387710723 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -59.28167, 0, -11.556248)
+
+[node name="Pine_Tree_Medium74" parent="." unique_id=218722541 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -59.28167, 0, -41.342674)
+
+[node name="Pine_Tree_Medium73" parent="." unique_id=1265051783 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -59.28167, 0, 6.733551)
+
+[node name="Pine_Tree_Medium70" parent="." unique_id=167219965 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -70.01975, 0, 18.506073)
+
+[node name="Pine_Tree_Medium71" parent="." unique_id=1896469169 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -70.01975, 0, -25.294727)
+
+[node name="Pine_Tree_Medium72" parent="." unique_id=1701075210 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, -70.01975, 0, -60.79201)
+
+[node name="Snow_Pile_Large47" parent="." unique_id=1596920622 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40.900066, 0.48979425, 15.041607)
+
+[node name="Snow_Pile_Large48" parent="." unique_id=2121225669 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -55.549126, 0.48979425, 18.69743)
+
+[node name="Snow_Pile_Small25" parent="." unique_id=1554505453 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -62.341682, 0.5002066, 15.887257)
+
+[node name="Snow_Pile_Small26" parent="." unique_id=1662316086 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -46.777637, 0.5002066, 22.22971)
+
+[node name="Snow_Path_1x38" parent="." unique_id=436040776 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.08333, 0.4678228, 20.210545)
+
+[node name="Snow_Path_1x21" parent="." unique_id=1416011009 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.4964147, 0.4678228, 88.3121)
+
+[node name="Snow_Path_1x22" parent="." unique_id=1678588689 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.3278046, 0.4678228, 94.44912)
+
+[node name="rock_snow_297" parent="." unique_id=1829833665 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.401543, 0, 100.08259)
+
+[node name="Pine_Tree_Medium58" parent="." unique_id=717389340 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 141.8142, 0, 92.808136)
+
+[node name="Pine_Tree_Medium59" parent="." unique_id=692291632 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 160.96498, 0, 100.604866)
+
+[node name="Pine_Tree_Medium60" parent="." unique_id=635574703 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 159.44281, 0, 113.13452)
+
+[node name="Pine_Tree_Medium61" parent="." unique_id=688363226 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 125.65085, 0, 118.260345)
+
+[node name="Pine_Tree_Medium62" parent="." unique_id=1472179790 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 158.34203, 0, 136.64699)
+
+[node name="Pine_Tree_Medium63" parent="." unique_id=1550769449 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 147.85895, 0, 118.260345)
+
+[node name="Pine_Tree_Medium64" parent="." unique_id=483216270 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 160.0652, 0, 126.41232)
+
+[node name="Pine_Tree_Medium65" parent="." unique_id=614262090 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 139.01346, 0, 126.66516)
+
+[node name="Pine_Tree_Medium66" parent="." unique_id=2143099462 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 134.41664, 0, 105.80573)
+
+[node name="Pine_Tree_Medium67" parent="." unique_id=1982406396 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 110.315956, 0, 83.662445)
+
+[node name="Pine_Tree_Medium68" parent="." unique_id=562664249 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 123.67856, 0, 92.06725)
+
+[node name="Snowball_Stack20" parent="." unique_id=226641187 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 163.04263, 0.49091214, 86.893196)
+
+[node name="Snowball_Stack21" parent="." unique_id=908548194 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 149.91235, 0.49091214, 78.19707)
+
+[node name="Snow_Pile_Large36" parent="." unique_id=170372611 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.57544, 0.48979425, 103.67264)
+
+[node name="Snow_Pile_Large37" parent="." unique_id=1684865618 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.8157, 0.48979425, 94.4515)
+
+[node name="Snow_Pile_Large38" parent="." unique_id=1312219865 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.16664, 0.48979425, 98.10732)
+
+[node name="Snow_Pile_Small21" parent="." unique_id=1588330944 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 112.374084, 0.5002066, 95.29715)
+
+[node name="Snow_Pile_Small22" parent="." unique_id=1757177582 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150.92154, 0.5002066, 103.70492)
+
+[node name="Snow_Pile_Small23" parent="." unique_id=14555297 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 147.13846, 0.5002066, 99.216965)
+
+[node name="Snow_Pile_Small24" parent="." unique_id=1585392613 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.938126, 0.5002066, 101.6396)
+
+[node name="Snow_Path_1x33" parent="." unique_id=847668397 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.68066, 0.4678228, 97.54798)
+
+[node name="Snow_Path_1x34" parent="." unique_id=311733704 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.63245, 0.4678228, 99.62044)
+
+[node name="Snow_Path_1x35" parent="." unique_id=542429945 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 157.75624, 0.4678228, 96.99187)
+
+[node name="Snow_Path_1x36" parent="." unique_id=1227581562 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 153.92485, 0.4678228, 103.12888)
+
+[node name="rock_snow_299" parent="." unique_id=1729878419 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 166.6175, 0, 108.76235)
+
+[node name="Pine_Tree_Medium40" parent="." unique_id=1292359792 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 89.20303, 0, 83.33498)
+
+[node name="Pine_Tree_Medium41" parent="." unique_id=563148110 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 65.10235, 0, 49.53021)
+
+[node name="Pine_Tree_Medium42" parent="." unique_id=1510734408 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 65.10235, 0, 61.19168)
+
+[node name="Pine_Tree_Medium43" parent="." unique_id=1610379633 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 87.31044, 0, 61.19168)
+
+[node name="Pine_Tree_Medium44" parent="." unique_id=1828387912 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 99.5167, 0, 69.34364)
+
+[node name="Pine_Tree_Medium45" parent="." unique_id=651560173 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 78.46495, 0, 69.59649)
+
+[node name="Pine_Tree_Medium46" parent="." unique_id=2019559819 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 78.46495, 0, 84.12837)
+
+[node name="Pine_Tree_Medium47" parent="." unique_id=2107250715 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 66.06294, 0, 73.4782)
+
+[node name="Pine_Tree_Small18" parent="." unique_id=946233593 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 51.840927, 0, 43.1465)
+
+[node name="Snow_Pile_Large30" parent="." unique_id=1452282112 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80.02693, 0.48979425, 46.603966)
+
+[node name="Snow_Pile_Large31" parent="." unique_id=1003611231 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 58.618134, 0.48979425, 41.03865)
+
+[node name="Snow_Pile_Small14" parent="." unique_id=1250153157 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51.825577, 0.5002066, 38.22848)
+
+[node name="Snow_Pile_Small15" parent="." unique_id=869939291 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 67.389626, 0.5002066, 44.570927)
+
+[node name="Snow_Path_1x23" parent="." unique_id=1080674001 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 71.08394, 0.4678228, 42.55177)
+
+[node name="Bare_Tree63" parent="." unique_id=529034029 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 101.759865, -1.9073486e-06, -12.135735)
+
+[node name="Snowball_Stack26" parent="." unique_id=2056952069 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 105.16807, 0.49091214, -13.419607)
+
+[node name="Snow_Pile_Large56" parent="." unique_id=1326775351 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 83.58414, 0.48979425, -18.434149)
+
+[node name="Snow_Pile_Small32" parent="." unique_id=1660842880 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 102.39418, 0.5002066, 7.600292)
+
+[node name="Snow_Path_1x43" parent="." unique_id=562175171 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.93638, 0.4678228, 5.931305)
+
+[node name="Snow_Pile_Large57" parent="." unique_id=510418975 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 101.00355, 0.48979425, 12.055962)
+
+[node name="Snow_Pile_Large58" parent="." unique_id=813274483 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 79.59475, 0.48979425, 6.4906464)
+
+[node name="Snow_Pile_Small33" parent="." unique_id=1492780992 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 88.36624, 0.5002066, 10.0229225)
+
+[node name="Snow_Path_1x44" parent="." unique_id=1558133898 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 92.060555, 0.4678228, 8.003765)
+
+[node name="Log_Snow13" parent="." unique_id=1518202566 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 90.65984, 0.47499275, 70.575)
+
+[node name="Log_Snow14" parent="." unique_id=523776945 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 90.65984, 0.47499275, 70.575)
+
+[node name="Pine_Tree_Medium48" parent="." unique_id=455283890 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 102.093346, 0, 91.9251)
+
+[node name="Pine_Tree_Medium49" parent="." unique_id=1755355562 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 96.09357, 0, 104.454765)
+
+[node name="Pine_Tree_Medium50" parent="." unique_id=1097687132 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 84.509705, 0, 109.58059)
+
+[node name="Pine_Tree_Medium51" parent="." unique_id=399270140 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 75.66421, 0, 117.9854)
+
+[node name="Pine_Tree_Medium91" parent="." unique_id=420678437 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 75.66421, 0, 134.60678)
+
+[node name="Pine_Tree_Medium92" parent="." unique_id=1347204933 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 98.13459, 0, 134.60678)
+
+[node name="Pine_Tree_Medium93" parent="." unique_id=1066263562 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 98.13459, 0, 121.49832)
+
+[node name="Pine_Tree_Medium94" parent="." unique_id=1425376500 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 114.39191, 0, 121.49832)
+
+[node name="Pine_Tree_Medium95" parent="." unique_id=736044117 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 114.39191, 0, 141.21358)
+
+[node name="Pine_Tree_Medium96" parent="." unique_id=1510007218 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 135.761, 0, 141.21358)
+
+[node name="Pine_Tree_Medium97" parent="." unique_id=504857001 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 148.39723, 0, 73.25725)
+
+[node name="Pine_Tree_Medium98" parent="." unique_id=952266466 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 161.09459, 0, 73.25725)
+
+[node name="Pine_Tree_Medium99" parent="." unique_id=233859648 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 161.09459, 0, 49.252266)
+
+[node name="Pine_Tree_Medium100" parent="." unique_id=888269508 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 161.09459, 0, 26.252266)
+
+[node name="Pine_Tree_Medium101" parent="." unique_id=1864774757 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -43)
+
+[node name="Log_Snow23" parent="." unique_id=797602307 instance=ExtResource("2_ae4fe")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 110.594124, 0.47499275, -50.759953)
+
+[node name="Snowball35" parent="." unique_id=1833860474 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 89.40702, 0.4993043, -53.71077)
+
+[node name="Snowball36" parent="." unique_id=1307039547 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 113.970436, 0.4993043, -53.71077)
+
+[node name="Snowball37" parent="." unique_id=937443488 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 107.24734, 0.4993043, -57.030132)
+
+[node name="Snowball38" parent="." unique_id=1174805540 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 81.221924, 0.4993043, -57.434814)
+
+[node name="Snowball39" parent="." unique_id=318635377 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 100.28598, 0.4993043, -53.71077)
+
+[node name="Snow_Pile_Large59" parent="." unique_id=562768290 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74.41318, 0.48979425, -52.105827)
+
+[node name="Snow_Pile_Medium35" parent="." unique_id=2096873089 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 114.64531, 0.50872636, -56.232483)
+
+[node name="Pine_Tree_Large29" parent="." unique_id=1276229575 instance=ExtResource("3_xjl7s")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 150.49905, 0.4552269, -86.29279)
+
+[node name="Pine_Tree_Small25" parent="." unique_id=1877791056 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 152.0678, 0, -63.856045)
+
+[node name="Pine_Tree_Small28" parent="." unique_id=868486838 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 152.0678, 0, -40.48898)
+
+[node name="Pine_Tree_Small29" parent="." unique_id=114525194 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 141.40367, 0, -30.23471)
+
+[node name="Pine_Tree_Small30" parent="." unique_id=1505333400 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 161.60352, 0, -30.23471)
+
+[node name="Pine_Tree_Small31" parent="." unique_id=476960299 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 161.60352, 0, -77.87927)
+
+[node name="Pine_Tree_Small32" parent="." unique_id=969875697 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 161.60352, 0, -7.843918)
+
+[node name="Pine_Tree_Small26" parent="." unique_id=236476189 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 125.72693, 0, -76.17886)
+
+[node name="Pine_Tree_Small27" parent="." unique_id=843003826 instance=ExtResource("5_qcr3x")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 121.75671, 0, -86.41301)
+
+[node name="Snowball40" parent="." unique_id=1077087179 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 123.45453, 0.4993043, -97.510544)
+
+[node name="Snowball41" parent="." unique_id=1041796195 instance=ExtResource("6_dwgod")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 129.04883, 0.4993043, -87.29607)
+
+[node name="Signpost_Snow4" parent="." unique_id=1347690355 instance=ExtResource("7_8q70u")]
+transform = Transform3D(-0.3092816, 0, 2.4807954, 0, 2.5000002, 0, -2.4807954, 0, -0.3092816, 93.38864, -1.9073486e-06, -53.419834)
+
+[node name="Snowball_Stack27" parent="." unique_id=405679885 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 91.07056, 0.49091214, -51.370174)
+
+[node name="Snow_Pile_Large60" parent="." unique_id=61840246 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 100.8271, 0.48979425, -52.950916)
+
+[node name="Snow_Pile_Large61" parent="." unique_id=2038791000 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.5428, 0.48979425, -92.75665)
+
+[node name="Snow_Pile_Large62" parent="." unique_id=388299031 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 98.77997, 0.48979425, -73.74304)
+
+[node name="Snow_Pile_Large63" parent="." unique_id=1454938791 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.58036, 0.48979425, -68.01783)
+
+[node name="Snow_Pile_Large64" parent="." unique_id=1622829620 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.33562, 0.48979425, -65.60399)
+
+[node name="Snow_Pile_Medium36" parent="." unique_id=416596385 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.94878, 0.50872636, -83.43677)
+
+[node name="Snow_Pile_Medium37" parent="." unique_id=44945965 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.8542, 0.50872636, -56.17691)
+
+[node name="Snow_Pile_Medium38" parent="." unique_id=1054208868 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 91.505714, 0.50872636, -58.01653)
+
+[node name="Snow_Pile_Medium39" parent="." unique_id=1704446468 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.03705, 0.50872636, -57.92423)
+
+[node name="Pine_Tree_Medium104" parent="." unique_id=1071827487 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 115.61507, 0, -51.869186)
+
+[node name="Pine_Tree_Medium52" parent="." unique_id=69095836 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 71.0674, 0, 97.12597)
+
+[node name="Snowball_Stack15" parent="." unique_id=925793463 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 99.69339, 0.49091214, 78.21343)
+
+[node name="Snowball_Stack16" parent="." unique_id=483380295 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 86.56311, 0.49091214, 69.5173)
+
+[node name="Snow_Pile_Large32" parent="." unique_id=731647556 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 77.22619, 0.48979425, 94.992874)
+
+[node name="Snow_Pile_Large33" parent="." unique_id=814935770 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 70.46646, 0.48979425, 85.771736)
+
+[node name="Snow_Pile_Large34" parent="." unique_id=1290116563 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.817398, 0.48979425, 89.42756)
+
+[node name="Snow_Pile_Small16" parent="." unique_id=659738727 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 49.02484, 0.5002066, 86.617386)
+
+[node name="Snow_Pile_Small17" parent="." unique_id=232634226 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.5723, 0.5002066, 95.025154)
+
+[node name="Snow_Pile_Small18" parent="." unique_id=2111426526 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 83.78922, 0.5002066, 90.5372)
+
+[node name="Snow_Pile_Small19" parent="." unique_id=347937823 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 64.58889, 0.5002066, 92.95984)
+
+[node name="Snow_Path_1x24" parent="." unique_id=1170937498 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 97.18385, 0.4678228, 68.56916)
+
+[node name="Snow_Path_1x25" parent="." unique_id=1696301601 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 80.33142, 0.4678228, 88.86822)
+
+[node name="Snow_Path_1x26" parent="." unique_id=1871599195 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 68.283195, 0.4678228, 90.940674)
+
+[node name="Snow_Path_1x27" parent="." unique_id=805900678 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 94.407, 0.4678228, 88.3121)
+
+[node name="Snow_Path_1x28" parent="." unique_id=325473396 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 90.57561, 0.4678228, 94.44912)
+
+[node name="rock_snow_298" parent="." unique_id=11172493 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 106.304955, 0, 100.08259)
+
+[node name="Pine_Tree_Medium75" parent="." unique_id=1460975674 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 24.8036, 0, 111.99861)
+
+[node name="Pine_Tree_Medium76" parent="." unique_id=599859467 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 47.0117, 0, 111.99861)
+
+[node name="Pine_Tree_Medium77" parent="." unique_id=1827005664 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 33.569393, 0, 99.544)
+
+[node name="Pine_Tree_Medium78" parent="." unique_id=1880743406 instance=ExtResource("4_q7fx0")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 22.83131, 0, 85.80552)
+
+[node name="Snow_Pile_Large52" parent="." unique_id=2133643488 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 39.72819, 0.48979425, 97.410904)
+
+[node name="Snow_Pile_Large53" parent="." unique_id=1847706667 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 32.968456, 0.48979425, 88.189766)
+
+[node name="Snow_Pile_Large54" parent="." unique_id=1214227430 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.319393, 0.48979425, 91.84559)
+
+[node name="Snow_Pile_Small27" parent="." unique_id=1877430098 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.526836, 0.5002066, 89.035416)
+
+[node name="Snow_Pile_Small28" parent="." unique_id=373460878 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 50.07429, 0.5002066, 97.443184)
+
+[node name="Snow_Pile_Small29" parent="." unique_id=2014898114 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.29121, 0.5002066, 92.95523)
+
+[node name="Snow_Pile_Small30" parent="." unique_id=1703538096 instance=ExtResource("12_kp4d7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.090878, 0.5002066, 95.37787)
+
+[node name="Snow_Path_1x39" parent="." unique_id=430935030 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.833416, 0.4678228, 91.28625)
+
+[node name="Snow_Path_1x40" parent="." unique_id=264668224 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.785198, 0.4678228, 93.3587)
+
+[node name="Snow_Path_1x41" parent="." unique_id=80735499 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 53.077602, 0.4678228, 96.86715)
+
+[node name="Snowball_Stack24" parent="." unique_id=1215898561 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -1.1538582, 0.49091214, 71.9517)
+
+[node name="Snow_Path_1x42" parent="." unique_id=970472058 instance=ExtResource("14_iiou7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.4402504, 0.4678228, 82.05037)
+
+[node name="rock_snow_300" parent="." unique_id=1255446855 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4577065, 0, 93.820854)
+
+[node name="rock_snow_015" parent="." unique_id=105818084 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(13, 0, 0, 0, 13, 0, 0, 0, 13, 126.90314, 0, -33.962597)
+
+[node name="rock_snow_016" parent="." unique_id=635405280 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(13, 0, 0, 0, 13, 0, 0, 0, 13, 127.60253, 0, 65.15592)
+
+[node name="Bare_Tree13" parent="." unique_id=1963475528 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 114.1499, -1.4062991, 46.330215)
+
+[node name="Bare_Tree17" parent="." unique_id=654577651 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 114.1499, 0.23731709, -22.331425)
+
+[node name="Bare_Tree18" parent="." unique_id=1757986976 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 123.82915, 0.23731709, -22.331425)
+
+[node name="Bare_Tree19" parent="." unique_id=1394663088 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 135.44067, 0.23731709, -22.331425)
+
+[node name="Bare_Tree25" parent="." unique_id=126154922 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 144.98003, 0.23731709, -22.331425)
+
+[node name="Bare_Tree20" parent="." unique_id=697389848 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 153.75229, 0.23731709, 30.665714)
+
+[node name="Bare_Tree22" parent="." unique_id=586430596 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 153.75229, 0.23731709, 16.549355)
+
+[node name="Bare_Tree23" parent="." unique_id=652903550 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 153.75229, 0.23731709, 4.6888523)
+
+[node name="Bare_Tree24" parent="." unique_id=577276010 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 153.75229, 0.23731709, -18.718378)
+
+[node name="Bare_Tree21" parent="." unique_id=2103557638 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 153.02184, 0.23731709, -6.2958965)
+
+[node name="Bare_Tree14" parent="." unique_id=175302873 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 125.15017, 0.23731709, 46.330215)
+
+[node name="Bare_Tree15" parent="." unique_id=389889390 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 137.28085, 0.23731709, 46.330215)
+
+[node name="Bare_Tree16" parent="." unique_id=1373393263 instance=ExtResource("1_cunwi")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 148.58293, 0.23731709, 46.330215)
+
+[node name="Snow_Pile_Large19" parent="." unique_id=153261380 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 150.10387, 0.5307641, -1.4639783)
+
+[node name="Snow_Pile_Large20" parent="." unique_id=291208802 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 129.97812, 0.5307641, 14.148706)
+
+[node name="Snow_Pile_Large21" parent="." unique_id=611885220 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.53664, 0.5307641, -17.25766)
+
+[node name="Snow_Pile_Large22" parent="." unique_id=1067006550 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.18988, 0.5307641, 28.006138)
+
+[node name="Snowball_Stack7" parent="." unique_id=1856288233 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149.43515, -11.562868, -11.660027)
+
+[node name="Snowball_Stack10" parent="." unique_id=280280547 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.3378, 0.45415783, 49.817398)
+
+[node name="Snowball_Stack12" parent="." unique_id=1245999003 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 111.38453, 0.45415783, 47.829678)
+
+[node name="Snowball_Stack11" parent="." unique_id=1579976451 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.43813, 0.45415783, 49.817398)
+
+[node name="Snowball_Stack9" parent="." unique_id=2023002004 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.30034, -11.562868, -18.73648)
+
+[node name="Snowball_Stack8" parent="." unique_id=1731557081 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149.43515, -11.562868, 17.222782)
+
+[node name="Snow_Pile_Large23" parent="." unique_id=1245797135 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.70108, 0.073981285, 47.067043)
+
+[node name="Snow_Pile_Large24" parent="." unique_id=1916706598 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.48987, 0.073981285, 47.067043)
+
+[node name="Snow_Pile_Large25" parent="." unique_id=821423529 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.07553, 0.073981285, 47.067043)
+
+[node name="Snow_Pile_Large26" parent="." unique_id=1349500744 instance=ExtResource("10_lnu1t")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149.55489, -11.943045, 40.84149)
+
+[node name="Snow_Pile_Medium12" parent="." unique_id=1716893603 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.8937, 0.073981285, 49.193398)
+
+[node name="Snow_Pile_Medium13" parent="." unique_id=414404813 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.93051, 0.073981285, 49.105015)
+
+[node name="Snow_Pile_Medium14" parent="." unique_id=1076553662 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116.07981, 0.073981285, 48.94186)
+
+[node name="Snow_Pile_Medium15" parent="." unique_id=1549559998 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 149.4009, 0.073981285, 48.845036)
+
+[node name="Snow_Pile_Medium16" parent="." unique_id=1807490698 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 156.41997, -11.943045, 25.3653)
+
+[node name="Snow_Pile_Medium17" parent="." unique_id=449757903 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 154.49425, -11.943045, 33.967896)
+
+[node name="Snow_Pile_Medium18" parent="." unique_id=2088307665 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 155.14581, -11.943045, 12.301502)
+
+[node name="Snow_Pile_Medium19" parent="." unique_id=1102063851 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 156.80154, -11.943045, -8.211945)
+
+[node name="Snow_Pile_Medium20" parent="." unique_id=720648365 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.13455, 0.6531949, 31.56562)
+
+[node name="Snow_Pile_Medium23" parent="." unique_id=1943302558 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.13455, 0.6531949, 8.658348)
+
+[node name="Snow_Pile_Medium22" parent="." unique_id=432949466 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.95018, 0.6531949, 38.347965)
+
+[node name="Snow_Pile_Medium21" parent="." unique_id=517301837 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.95035, 0.6531949, 24.61192)
+
+[node name="Bare_Tree26" parent="." unique_id=880145603 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 127.24536, 0.03160143, 6.3798103)
+
+[node name="Bare_Tree27" parent="." unique_id=2088779048 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 127.24536, 0.03160143, 19.81499)
+
+[node name="Bare_Tree28" parent="." unique_id=567010059 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 127.24536, 0.03160143, 12.800169)
+
+[node name="Bare_Tree29" parent="." unique_id=2056192998 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 131.8311, 0.03160143, 12.800169)
+
+[node name="Bare_Tree36" parent="." unique_id=502512643 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 142.66794, 0.03160143, 12.800169)
+
+[node name="Bare_Tree35" parent="." unique_id=812901474 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 135.47668, 0.03160143, 17.00344)
+
+[node name="Bare_Tree30" parent="." unique_id=811461691 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 131.8311, 0.03160143, 4.548855)
+
+[node name="Bare_Tree31" parent="." unique_id=1817236000 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 131.8311, 0.03160143, 23.678078)
+
+[node name="Bare_Tree38" parent="." unique_id=1284185071 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 136.60497, 0.21429062, 27.845905)
+
+[node name="Bare_Tree41" parent="." unique_id=213777431 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 141.01599, 0.21429062, 34.67835)
+
+[node name="Bare_Tree40" parent="." unique_id=185411741 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 131.68314, 0.21429062, 34.255516)
+
+[node name="Bare_Tree39" parent="." unique_id=1390863795 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 136.60497, 0.21429062, 34.16167)
+
+[node name="Bare_Tree37" parent="." unique_id=1469005306 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 138.9875, 0.21429062, 23.678078)
+
+[node name="Bare_Tree42" parent="." unique_id=1100010175 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 142.93849, 0.21429062, 20.68913)
+
+[node name="Bare_Tree32" parent="." unique_id=529973012 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 126.13756, 0.21429062, 25.848444)
+
+[node name="Bare_Tree33" parent="." unique_id=1131008450 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 126.13756, 0.21429062, 3.209404)
+
+[node name="Bare_Tree34" parent="." unique_id=138145598 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 138.7062, 0.21429062, 3.209404)
+
+[node name="Bare_Tree43" parent="." unique_id=1241179980 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 138.7062, 0.21429062, -8.891715)
+
+[node name="Bare_Tree44" parent="." unique_id=332433526 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 136.37599, 0.21429062, -5.945807)
+
+[node name="Bare_Tree47" parent="." unique_id=1939072297 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 132.49556, 0.21429062, -3.1685238)
+
+[node name="Bare_Tree48" parent="." unique_id=1615748101 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 136.32018, 0.21429062, 0.28955364)
+
+[node name="Bare_Tree49" parent="." unique_id=314490493 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 136.5477, 0.21429062, 12.140232)
+
+[node name="Bare_Tree45" parent="." unique_id=96871567 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 136.58553, 0.21429062, -12.963205)
+
+[node name="Bare_Tree46" parent="." unique_id=607580159 instance=ExtResource("1_cunwi")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 143.07294, 0.21429062, -6.5078564)
+
+[node name="rock_snow_017" parent="." unique_id=1656519078 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135.15964, 0.4029956, 36.5884)
+
+[node name="rock_snow_018" parent="." unique_id=312237853 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.98628, 0.3104205, 18.114395)
+
+[node name="rock_snow_019" parent="." unique_id=111643742 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.18523, 0.4029956, 38.19357)
+
+[node name="rock_snow_020" parent="." unique_id=1711287494 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.08572, 0.4029956, 33.87255)
+
+[node name="rock_snow_021" parent="." unique_id=582495388 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.44989, 0.4029956, 34.68165)
+
+[node name="rock_snow_033" parent="." unique_id=608084948 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.72221, 0.4029956, 41.144276)
+
+[node name="rock_snow_034" parent="." unique_id=1299049942 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.41685, 0.4029956, 41.64981)
+
+[node name="rock_snow_035" parent="." unique_id=2127127135 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.44017, 0.4029956, 41.146965)
+
+[node name="rock_snow_036" parent="." unique_id=958277858 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.70909, 0.4029956, 41.348953)
+
+[node name="rock_snow_037" parent="." unique_id=244641646 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.84569, 0.4029956, 41.34591)
+
+[node name="rock_snow_038" parent="." unique_id=82009651 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.54861, 0.4029956, 39.588253)
+
+[node name="rock_snow_039" parent="." unique_id=637204301 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135.5231, 0.4029956, 41.4546)
+
+[node name="rock_snow_029" parent="." unique_id=1379086862 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.20901, 0.4029956, 39.97388)
+
+[node name="rock_snow_030" parent="." unique_id=1502277869 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.62956, 0.4029956, 40.128693)
+
+[node name="rock_snow_031" parent="." unique_id=736084592 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.19412, 0.4029956, 39.588253)
+
+[node name="rock_snow_032" parent="." unique_id=125116176 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 129.23996, 0.4029956, 41.026253)
+
+[node name="rock_snow_022" parent="." unique_id=1426720827 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.1703, 0.4029956, 38.19357)
+
+[node name="rock_snow_023" parent="." unique_id=292656265 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.25719, 0.4029956, 34.474125)
+
+[node name="rock_snow_024" parent="." unique_id=1532464058 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.80577, 0.4029956, 31.785946)
+
+[node name="rock_snow_025" parent="." unique_id=1224635930 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.17447, 0.4029956, 38.572968)
+
+[node name="rock_snow_026" parent="." unique_id=1293907167 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.02623, 0.4029956, 40.958233)
+
+[node name="rock_snow_044" parent="." unique_id=1069490828 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.02623, 0.4029956, 36.28036)
+
+[node name="rock_snow_040" parent="." unique_id=618867157 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.46421, 0.4029956, 40.958233)
+
+[node name="rock_snow_041" parent="." unique_id=1215465372 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.88666, 0.4029956, 40.958233)
+
+[node name="rock_snow_042" parent="." unique_id=970215579 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.29339, 0.4029956, 38.779568)
+
+[node name="rock_snow_046" parent="." unique_id=1590102675 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.30693, 0.4029956, 38.779568)
+
+[node name="rock_snow_047" parent="." unique_id=1202977863 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.30693, 0.4029956, 36.268597)
+
+[node name="rock_snow_048" parent="." unique_id=1221625741 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.17718, 0.4029956, 36.268597)
+
+[node name="rock_snow_049" parent="." unique_id=541410601 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.17718, 0.4029956, 33.31103)
+
+[node name="rock_snow_050" parent="." unique_id=1278602762 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.29813, 0.4029956, 33.31103)
+
+[node name="rock_snow_051" parent="." unique_id=1418399278 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.27067, 0.4029956, 33.31103)
+
+[node name="rock_snow_052" parent="." unique_id=1281845438 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.27067, 0.4029956, 36.497818)
+
+[node name="rock_snow_053" parent="." unique_id=1657036962 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.498375, 0.4029956, 38.684727)
+
+[node name="rock_snow_054" parent="." unique_id=1705384170 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.498375, 0.4029956, 30.617435)
+
+[node name="rock_snow_055" parent="." unique_id=1118766572 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.98303, 0.4029956, 30.617435)
+
+[node name="rock_snow_056" parent="." unique_id=1252710541 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.578224, 0.4029956, 28.136536)
+
+[node name="rock_snow_057" parent="." unique_id=694799095 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.578224, 0.4029956, 24.854645)
+
+[node name="rock_snow_058" parent="." unique_id=1228879609 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.27711, 0.4029956, 18.319689)
+
+[node name="rock_snow_059" parent="." unique_id=1066098514 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.3612, 0.4029956, 18.319689)
+
+[node name="rock_snow_060" parent="." unique_id=1264454587 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.3612, 0.4029956, 21.049221)
+
+[node name="rock_snow_061" parent="." unique_id=1408293955 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.29104, 0.4029956, 21.049221)
+
+[node name="rock_snow_062" parent="." unique_id=1309107999 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.29104, 0.4029956, 23.454165)
+
+[node name="rock_snow_063" parent="." unique_id=598174331 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.69795, 0.4029956, 23.454165)
+
+[node name="rock_snow_064" parent="." unique_id=114351710 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.69795, 0.4029956, 16.081022)
+
+[node name="rock_snow_065" parent="." unique_id=1141538627 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.798454, 0.4029956, 16.081022)
+
+[node name="rock_snow_066" parent="." unique_id=1188586771 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.798454, 0.4029956, 13.887272)
+
+[node name="rock_snow_067" parent="." unique_id=1816191934 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.770294, 0.4029956, 12.483191)
+
+[node name="rock_snow_068" parent="." unique_id=1187619603 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116.70038, 0.4672761, 8.345337)
+
+[node name="rock_snow_069" parent="." unique_id=321848709 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.06007, 0.4029956, 9.006718)
+
+[node name="rock_snow_070" parent="." unique_id=1062753629 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.06007, 0.4029956, 5.0067177)
+
+[node name="rock_snow_071" parent="." unique_id=1049217808 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116.94544, 0.4029956, 5.0067177)
+
+[node name="rock_snow_072" parent="." unique_id=227812728 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.846756, 0.4029956, 11.057204)
+
+[node name="rock_snow_073" parent="." unique_id=2009101836 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.7159, 0.2268095, 6.930158)
+
+[node name="rock_snow_074" parent="." unique_id=1491594007 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.623535, 0.4029956, 6.788224)
+
+[node name="rock_snow_075" parent="." unique_id=67491876 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.623535, 0.4029956, 0.55626154)
+
+[node name="rock_snow_076" parent="." unique_id=734491371 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.623535, 0.4029956, -3.1877513)
+
+[node name="rock_snow_077" parent="." unique_id=1287400832 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.69146, 0.4029956, -3.1877513)
+
+[node name="rock_snow_078" parent="." unique_id=353354841 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.69146, 0.4029956, 0.8122487)
+
+[node name="rock_snow_079" parent="." unique_id=82200559 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.69146, 0.4029956, 2.8054957)
+
+[node name="rock_snow_080" parent="." unique_id=545998095 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.87229, 0.19135344, -6.2143035)
+
+[node name="rock_snow_081" parent="." unique_id=1086418708 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.47397, 0.4029956, -6.2835317)
+
+[node name="rock_snow_082" parent="." unique_id=1876688364 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.47397, 0.4029956, -10.909859)
+
+[node name="rock_snow_083" parent="." unique_id=1283534600 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.54663, 0.4029956, -12.713314)
+
+[node name="rock_snow_084" parent="." unique_id=273350421 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.54663, 0.4029956, -8.713314)
+
+[node name="rock_snow_085" parent="." unique_id=178892426 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.61492, 0.4029956, -8.713314)
+
+[node name="rock_snow_086" parent="." unique_id=1182922879 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.67591, 0.44945478, -14.152815)
+
+[node name="rock_snow_087" parent="." unique_id=958978046 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.3158, 0.4029956, -10.351706)
+
+[node name="rock_snow_088" parent="." unique_id=1910457448 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.3158, 0.4029956, -6.8764052)
+
+[node name="rock_snow_089" parent="." unique_id=1032731025 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.70035, 0.10213232, -4.678163)
+
+[node name="rock_snow_090" parent="." unique_id=1353631449 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.64876, 0.10022926, -14.419459)
+
+[node name="rock_snow_091" parent="." unique_id=484351014 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.64876, 0.10022926, -15.192979)
+
+[node name="rock_snow_092" parent="." unique_id=109199449 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.57394, 0.10022926, -12.804293)
+
+[node name="rock_snow_093" parent="." unique_id=1648780401 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.9297, 0.10022926, -13.831049)
+
+[node name="rock_snow_094" parent="." unique_id=1663872013 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.94403, 0.10022926, -0.21550465)
+
+[node name="rock_snow_100" parent="." unique_id=1070286684 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.59258, 0.10022926, 24.683023)
+
+[node name="rock_snow_104" parent="." unique_id=32989895 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.82915, 0.10022926, 31.120516)
+
+[node name="rock_snow_105" parent="." unique_id=66163615 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.61584, 0.10022926, 24.5935)
+
+[node name="rock_snow_103" parent="." unique_id=13800229 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.05365, 0.10022926, 15.927579)
+
+[node name="rock_snow_101" parent="." unique_id=1497603453 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.07773, 0.10022926, 9.545019)
+
+[node name="rock_snow_106" parent="." unique_id=1489390958 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.07773, 0.10022926, 3.9729648)
+
+[node name="rock_snow_108" parent="." unique_id=1376626182 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.73953, 0.10022926, 3.0394945)
+
+[node name="rock_snow_107" parent="." unique_id=662531002 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.08003, 0.10022926, 11.323022)
+
+[node name="rock_snow_102" parent="." unique_id=1041280714 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.94403, 0.10022926, 6.7624483)
+
+[node name="rock_snow_098" parent="." unique_id=191747299 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.0777, 0.10022926, -2.7722197)
+
+[node name="rock_snow_099" parent="." unique_id=592118042 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.94403, 0.10022926, -7.166692)
+
+[node name="rock_snow_097" parent="." unique_id=425224335 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.2172, 0.10022926, -11.148279)
+
+[node name="rock_snow_095" parent="." unique_id=52505665 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.1696, 0.10022926, -14.943884)
+
+[node name="rock_snow_096" parent="." unique_id=1076177770 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.70523, 0.10022926, -11.273327)
+
+[node name="rock_snow_043" parent="." unique_id=882527189 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.94207, 0.10022926, 40.958233)
+
+[node name="rock_snow_045" parent="." unique_id=642531218 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.94207, 0.10022926, 36.54213)
+
+[node name="rock_snow_027" parent="." unique_id=96977513 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.534, 0.10022926, 31.529736)
+
+[node name="rock_snow_028" parent="." unique_id=1859021144 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.70467, 0.10022926, 39.141983)
+
+[node name="rock_snow_137" parent="." unique_id=426776060 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.90725, 0.13663864, 33.31103)
+
+[node name="rock_snow_138" parent="." unique_id=126389236 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.0282, 0.13663864, 33.31103)
+
+[node name="rock_snow_139" parent="." unique_id=82358912 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.00074, 0.13663864, 33.31103)
+
+[node name="rock_snow_140" parent="." unique_id=844857031 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.00074, 0.13663864, 36.497818)
+
+[node name="rock_snow_141" parent="." unique_id=1295885368 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.22845, 0.13663864, 38.684727)
+
+[node name="rock_snow_142" parent="." unique_id=802195146 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.22845, 0.13663864, 30.617435)
+
+[node name="rock_snow_143" parent="." unique_id=1509010653 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.713104, 0.13663864, 30.617435)
+
+[node name="rock_snow_144" parent="." unique_id=1475819336 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.3083, 0.13663864, 28.136536)
+
+[node name="rock_snow_145" parent="." unique_id=292900061 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.3083, 0.13663864, 24.854645)
+
+[node name="rock_snow_146" parent="." unique_id=234704474 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.00718, 0.13663864, 18.319689)
+
+[node name="rock_snow_147" parent="." unique_id=930889948 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.09127, 0.13663864, 18.319689)
+
+[node name="rock_snow_148" parent="." unique_id=1680519040 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.09127, 0.13663864, 21.049221)
+
+[node name="rock_snow_149" parent="." unique_id=1099073775 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.02111, 0.13663864, 21.049221)
+
+[node name="rock_snow_150" parent="." unique_id=1263685447 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.02111, 0.13663864, 23.454165)
+
+[node name="rock_snow_151" parent="." unique_id=677034230 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116.428024, 0.13663864, 23.454165)
+
+[node name="rock_snow_152" parent="." unique_id=1608360692 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116.428024, 0.13663864, 16.081022)
+
+[node name="rock_snow_153" parent="." unique_id=2072026503 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.52853, 0.13663864, 16.081022)
+
+[node name="rock_snow_154" parent="." unique_id=1403643568 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.52853, 0.13663864, 13.887272)
+
+[node name="rock_snow_155" parent="." unique_id=1022912108 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 116.50037, 0.13663864, 12.483191)
+
+[node name="rock_snow_156" parent="." unique_id=1524952913 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 115.43045, 0.20091915, 8.345337)
+
+[node name="rock_snow_157" parent="." unique_id=1619012729 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.79014, 0.13663864, 9.006718)
+
+[node name="rock_snow_158" parent="." unique_id=1102919259 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.79014, 0.13663864, 5.0067177)
+
+[node name="rock_snow_159" parent="." unique_id=633091750 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 115.675514, 0.13663864, 5.0067177)
+
+[node name="rock_snow_160" parent="." unique_id=850291657 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.57683, 0.13663864, 11.057204)
+
+[node name="rock_snow_161" parent="." unique_id=607305762 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.57683, 0.13663864, 2.954545)
+
+[node name="rock_snow_162" parent="." unique_id=1310658837 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.35361, 0.13663864, 6.788224)
+
+[node name="rock_snow_163" parent="." unique_id=1536269613 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.35361, 0.13663864, 0.55626154)
+
+[node name="rock_snow_164" parent="." unique_id=632340546 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.35361, 0.13663864, -3.1877513)
+
+[node name="rock_snow_165" parent="." unique_id=1814927453 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.42153, 0.13663864, -3.1877513)
+
+[node name="rock_snow_166" parent="." unique_id=2072179075 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.42153, 0.13663864, 0.8122487)
+
+[node name="rock_snow_167" parent="." unique_id=1374562088 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.42153, 0.13663864, 2.8054957)
+
+[node name="rock_snow_224" parent="." unique_id=1419422092 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.69146, 0.4029956, 0.8122487)
+
+[node name="rock_snow_225" parent="." unique_id=194818432 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.79014, 0.13663864, 5.0067177)
+
+[node name="rock_snow_230" parent="." unique_id=608620442 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.93554, 0.4029956, 22.995792)
+
+[node name="rock_snow_231" parent="." unique_id=1739958033 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.93554, 0.4029956, 20.802042)
+
+[node name="rock_snow_232" parent="." unique_id=47334546 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.98384, 0.4029956, 17.971973)
+
+[node name="rock_snow_233" parent="." unique_id=1726671214 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.66561, 0.13663864, 22.995792)
+
+[node name="rock_snow_234" parent="." unique_id=2146549774 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.66561, 0.13663864, 20.802042)
+
+[node name="rock_snow_235" parent="." unique_id=1785347885 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.92722, 0.13663864, 15.921488)
+
+[node name="rock_snow_236" parent="." unique_id=1290023565 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.92722, 0.13663864, 11.921488)
+
+[node name="rock_snow_237" parent="." unique_id=1322678510 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.71391, 0.13663864, 17.971973)
+
+[node name="rock_snow_238" parent="." unique_id=647991400 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.55862, 0.13663864, 7.727019)
+
+[node name="rock_snow_239" parent="." unique_id=1080937718 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.55862, 0.13663864, 9.720266)
+
+[node name="rock_snow_240" parent="." unique_id=1780754858 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.92722, 0.13663864, 11.921488)
+
+[node name="rock_snow_226" parent="." unique_id=47850720 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.893776, 0.38037872, 2.8054957)
+
+[node name="rock_snow_227" parent="." unique_id=24740691 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.71166, 0.4029956, -3.7628922)
+
+[node name="rock_snow_228" parent="." unique_id=1454119271 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.81034, 0.13663864, 0.43157673)
+
+[node name="rock_snow_229" parent="." unique_id=1594416514 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.441734, 0.13663864, -1.7696452)
+
+[node name="rock_snow_168" parent="." unique_id=1297917187 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.42153, 0.13663864, -6.2835317)
+
+[node name="rock_snow_169" parent="." unique_id=1265144066 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.20404, 0.13663864, -6.2835317)
+
+[node name="rock_snow_170" parent="." unique_id=321483072 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.20404, 0.13663864, -10.909859)
+
+[node name="rock_snow_171" parent="." unique_id=1264804913 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.2767, 0.13663864, -12.713314)
+
+[node name="rock_snow_172" parent="." unique_id=628357804 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 117.2767, 0.13663864, -8.713314)
+
+[node name="rock_snow_173" parent="." unique_id=1669276618 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.34499, 0.13663864, -8.713314)
+
+[node name="rock_snow_174" parent="." unique_id=1837754037 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.40598, 0.18309784, -14.152815)
+
+[node name="rock_snow_175" parent="." unique_id=1229420285 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.04587, 0.13663864, -10.351706)
+
+[node name="rock_snow_176" parent="." unique_id=1992008053 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.04587, 0.13663864, -6.8764052)
+
+[node name="rock_snow_177" parent="." unique_id=1637828086 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.43042, 0.13663864, -4.678163)
+
+[node name="rock_snow_201" parent="." unique_id=658842418 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.69784, 0.4029956, 14.830279)
+
+[node name="rock_snow_202" parent="." unique_id=1398577197 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.98761, 0.4029956, 7.3538065)
+
+[node name="rock_snow_203" parent="." unique_id=1361067752 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.7743, 0.4029956, 13.404293)
+
+[node name="rock_snow_204" parent="." unique_id=1371356616 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.7743, 0.4029956, 5.301634)
+
+[node name="rock_snow_205" parent="." unique_id=1169215135 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.55108, 0.4029956, 9.135313)
+
+[node name="rock_snow_206" parent="." unique_id=703916735 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.619, 0.4029956, -0.8406625)
+
+[node name="rock_snow_207" parent="." unique_id=32717090 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.619, 0.4029956, 3.1593375)
+
+[node name="rock_snow_208" parent="." unique_id=665293651 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.619, 0.4029956, 5.1525846)
+
+[node name="rock_snow_209" parent="." unique_id=150111989 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.40152, 0.4029956, -3.9364429)
+
+[node name="rock_snow_210" parent="." unique_id=378366182 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.40152, 0.4029956, -8.56277)
+
+[node name="rock_snow_211" parent="." unique_id=1201428238 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.45607, 0.13663864, 18.428112)
+
+[node name="rock_snow_212" parent="." unique_id=764209068 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.45607, 0.13663864, 16.23436)
+
+[node name="rock_snow_213" parent="." unique_id=1857988180 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.42791, 0.13663864, 14.830279)
+
+[node name="rock_snow_241" parent="." unique_id=1499537632 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.08638, 0.4029956, 11.681917)
+
+[node name="rock_snow_242" parent="." unique_id=942731085 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.60773, 0.4029956, 9.443251)
+
+[node name="rock_snow_243" parent="." unique_id=436156907 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.60773, 0.4029956, 7.2495003)
+
+[node name="rock_snow_244" parent="." unique_id=2123321301 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.65602, 0.4029956, 4.4194326)
+
+[node name="rock_snow_245" parent="." unique_id=1830025509 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.81645, 0.13663864, 11.681917)
+
+[node name="rock_snow_246" parent="." unique_id=1052357729 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135.47488, 0.13663864, 14.16427)
+
+[node name="rock_snow_247" parent="." unique_id=2100186219 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.7365, 0.13663864, 5.283716)
+
+[node name="rock_snow_248" parent="." unique_id=240322348 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135.52318, 0.13663864, 11.334202)
+
+[node name="rock_snow_249" parent="." unique_id=312365482 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.7365, 0.13663864, 5.283716)
+
+[node name="rock_snow_250" parent="." unique_id=616547199 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.23718, 0.13663864, 8.192508)
+
+[node name="rock_snow_214" parent="." unique_id=1475939940 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.71768, 0.13663864, 11.3538065)
+
+[node name="rock_snow_215" parent="." unique_id=1329740570 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.71768, 0.13663864, 7.3538065)
+
+[node name="rock_snow_216" parent="." unique_id=2036998629 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.50437, 0.13663864, 13.404293)
+
+[node name="rock_snow_217" parent="." unique_id=639923282 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.50437, 0.13663864, 5.301634)
+
+[node name="rock_snow_218" parent="." unique_id=57327595 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.349075, 0.13663864, -0.8406625)
+
+[node name="rock_snow_251" parent="." unique_id=1074837861 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.03305, 0.4029956, -1.8191142)
+
+[node name="rock_snow_252" parent="." unique_id=1129523811 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.9806, 0.13663864, 1.2766662)
+
+[node name="rock_snow_219" parent="." unique_id=702689535 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.349075, 0.13663864, 3.1593375)
+
+[node name="rock_snow_220" parent="." unique_id=538729542 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.349075, 0.13663864, 5.1525846)
+
+[node name="rock_snow_221" parent="." unique_id=1711777121 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 129.13159, 0.13663864, -3.9364429)
+
+[node name="rock_snow_256" parent="." unique_id=1319415809 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.08728, 0.13663864, 3.6624818)
+
+[node name="rock_snow_257" parent="." unique_id=455053014 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135.67847, 0.4029956, -0.7055378)
+
+[node name="rock_snow_258" parent="." unique_id=994452572 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.62602, 0.13663864, 2.3902426)
+
+[node name="rock_snow_259" parent="." unique_id=607183151 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.40854, 0.13663864, -0.7055378)
+
+[node name="rock_snow_253" parent="." unique_id=153633522 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.24939, 0.4029956, -3.9364429)
+
+[node name="rock_snow_254" parent="." unique_id=1471993278 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.19695, 0.13663864, -0.8406625)
+
+[node name="rock_snow_255" parent="." unique_id=799429335 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.97946, 0.13663864, -3.9364429)
+
+[node name="rock_snow_222" parent="." unique_id=40125095 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.27254, 0.13663864, -6.3662252)
+
+[node name="rock_snow_223" parent="." unique_id=670488640 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.35797, 0.13663864, -2.3310742)
+
+[node name="rock_snow_178" parent="." unique_id=535041688 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.37883, 0.13663864, -14.419459)
+
+[node name="rock_snow_179" parent="." unique_id=1504733310 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.37883, 0.13663864, -15.192979)
+
+[node name="rock_snow_180" parent="." unique_id=2136915189 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.30402, 0.13663864, -12.804293)
+
+[node name="rock_snow_181" parent="." unique_id=792616697 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.65977, 0.13663864, -13.831049)
+
+[node name="rock_snow_182" parent="." unique_id=1060486584 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.6741, 0.13663864, -0.21550465)
+
+[node name="rock_snow_183" parent="." unique_id=696160480 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.32265, 0.13663864, 24.683023)
+
+[node name="rock_snow_184" parent="." unique_id=1878529601 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.55922, 0.13663864, 31.120516)
+
+[node name="rock_snow_109" parent="." unique_id=1002728472 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.88971, 0.13663864, 36.5884)
+
+[node name="rock_snow_110" parent="." unique_id=189837550 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.71635, 0.044063568, 18.114395)
+
+[node name="rock_snow_111" parent="." unique_id=962816437 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135.9153, 0.13663864, 38.19357)
+
+[node name="rock_snow_112" parent="." unique_id=187763621 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.8158, 0.13663864, 33.87255)
+
+[node name="rock_snow_113" parent="." unique_id=1840903585 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.17996, 0.13663864, 34.68165)
+
+[node name="rock_snow_114" parent="." unique_id=180613499 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.45229, 0.13663864, 41.144276)
+
+[node name="rock_snow_115" parent="." unique_id=688354000 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.14693, 0.13663864, 41.64981)
+
+[node name="rock_snow_116" parent="." unique_id=1257188666 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.17024, 0.13663864, 41.146965)
+
+[node name="rock_snow_117" parent="." unique_id=103841438 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.43916, 0.13663864, 41.348953)
+
+[node name="rock_snow_118" parent="." unique_id=1242808309 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.57576, 0.13663864, 41.34591)
+
+[node name="rock_snow_119" parent="." unique_id=271766380 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.27869, 0.13663864, 39.588253)
+
+[node name="rock_snow_120" parent="." unique_id=694255289 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.25317, 0.13663864, 41.4546)
+
+[node name="rock_snow_121" parent="." unique_id=2062074375 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.93909, 0.13663864, 39.97388)
+
+[node name="rock_snow_122" parent="." unique_id=879322242 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.35963, 0.13663864, 40.128693)
+
+[node name="rock_snow_123" parent="." unique_id=2028549044 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.9242, 0.13663864, 39.588253)
+
+[node name="rock_snow_124" parent="." unique_id=1190843979 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.97003, 0.13663864, 41.026253)
+
+[node name="rock_snow_125" parent="." unique_id=2098984537 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.90038, 0.13663864, 38.19357)
+
+[node name="rock_snow_126" parent="." unique_id=1035096570 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.98726, 0.13663864, 34.474125)
+
+[node name="rock_snow_127" parent="." unique_id=21197163 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.53584, 0.13663864, 31.785946)
+
+[node name="rock_snow_128" parent="." unique_id=2061184983 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.90454, 0.13663864, 38.572968)
+
+[node name="rock_snow_129" parent="." unique_id=88083934 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.7563, 0.13663864, 40.958233)
+
+[node name="rock_snow_130" parent="." unique_id=370802327 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.7563, 0.13663864, 36.28036)
+
+[node name="rock_snow_131" parent="." unique_id=1430297225 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 118.19428, 0.13663864, 40.958233)
+
+[node name="rock_snow_132" parent="." unique_id=574825976 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.61673, 0.13663864, 40.958233)
+
+[node name="rock_snow_133" parent="." unique_id=1833272366 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.02346, 0.13663864, 38.779568)
+
+[node name="rock_snow_134" parent="." unique_id=1227236911 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.037, 0.13663864, 38.779568)
+
+[node name="rock_snow_135" parent="." unique_id=786580122 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.037, 0.13663864, 36.268597)
+
+[node name="rock_snow_200" parent="." unique_id=1462383220 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.43474, 0.13663864, 39.141983)
+
+[node name="rock_snow_199" parent="." unique_id=1746966705 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.26407, 0.13663864, 31.529736)
+
+[node name="rock_snow_260" parent="." unique_id=1349902253 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.08572, 0.4029956, 21.916754)
+
+[node name="rock_snow_261" parent="." unique_id=187850050 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.44989, 0.4029956, 22.725851)
+
+[node name="rock_snow_262" parent="." unique_id=678359175 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.82915, 0.10022926, 19.164719)
+
+[node name="rock_snow_263" parent="." unique_id=1310413497 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.534, 0.10022926, 19.573938)
+
+[node name="rock_snow_264" parent="." unique_id=1666040889 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.70467, 0.10022926, 27.186186)
+
+[node name="rock_snow_265" parent="." unique_id=1289307688 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.55922, 0.13663864, 19.164719)
+
+[node name="rock_snow_266" parent="." unique_id=996529322 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.8158, 0.13663864, 21.916754)
+
+[node name="rock_snow_267" parent="." unique_id=877353677 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.17996, 0.13663864, 22.725851)
+
+[node name="rock_snow_268" parent="." unique_id=1066274341 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.90454, 0.13663864, 26.61717)
+
+[node name="rock_snow_269" parent="." unique_id=2067003835 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.26407, 0.13663864, 19.573938)
+
+[node name="rock_snow_198" parent="." unique_id=699277859 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.67214, 0.13663864, 36.54213)
+
+[node name="rock_snow_197" parent="." unique_id=143454511 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.67214, 0.13663864, 40.958233)
+
+[node name="rock_snow_196" parent="." unique_id=672115313 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.4353, 0.13663864, -11.273327)
+
+[node name="rock_snow_195" parent="." unique_id=1521228920 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.89967, 0.13663864, -14.943884)
+
+[node name="rock_snow_194" parent="." unique_id=1781563589 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.94727, 0.13663864, -11.148279)
+
+[node name="rock_snow_193" parent="." unique_id=1628943849 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.6741, 0.13663864, -7.166692)
+
+[node name="rock_snow_192" parent="." unique_id=586976726 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.80777, 0.13663864, -2.7722197)
+
+[node name="rock_snow_191" parent="." unique_id=2126874480 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.6741, 0.13663864, 6.7624483)
+
+[node name="rock_snow_190" parent="." unique_id=1054540513 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.8101, 0.13663864, 11.323022)
+
+[node name="rock_snow_189" parent="." unique_id=2085396608 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.4696, 0.13663864, 3.0394945)
+
+[node name="rock_snow_188" parent="." unique_id=1829753837 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.8078, 0.13663864, 3.9729648)
+
+[node name="rock_snow_187" parent="." unique_id=1333126520 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.8078, 0.13663864, 9.545019)
+
+[node name="rock_snow_186" parent="." unique_id=1297364140 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.78372, 0.13663864, 15.927579)
+
+[node name="rock_snow_291" parent="." unique_id=1874393597 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.82042, 0.22747087, 21.376644)
+
+[node name="rock_snow_292" parent="." unique_id=1590244539 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.88779, 0.017279625, 19.189827)
+
+[node name="rock_snow_293" parent="." unique_id=828032633 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.55049, -0.03888607, 21.376644)
+
+[node name="rock_snow_294" parent="." unique_id=1944864601 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.66328, 0.017279625, 22.426968)
+
+[node name="rock_snow_295" parent="." unique_id=1042703104 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.39336, 0.053689003, 22.426968)
+
+[node name="rock_snow_296" parent="." unique_id=1147308664 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.61786, 0.053689003, 19.189827)
+
+[node name="rock_snow_185" parent="." unique_id=1022840893 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.34592, 0.13663864, 24.5935)
+
+[node name="rock_snow_136" parent="." unique_id=1296808028 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.90725, 0.13663864, 36.268597)
+
+[node name="Snow_Pile_Medium33" parent="." unique_id=308924202 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.721954, 0.6531949, 24.61192)
+
+[node name="rock_snow_301" parent="." unique_id=1419463580 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.07854, 0.4029956, 36.268597)
+
+[node name="rock_snow_302" parent="." unique_id=1726871639 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.948784, 0.4029956, 36.268597)
+
+[node name="rock_snow_303" parent="." unique_id=860435718 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.948784, 0.4029956, 33.31103)
+
+[node name="rock_snow_304" parent="." unique_id=1313082958 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.06973, 0.4029956, 33.31103)
+
+[node name="rock_snow_305" parent="." unique_id=228035314 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.042274, 0.4029956, 33.31103)
+
+[node name="rock_snow_306" parent="." unique_id=559858857 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.26998, 0.4029956, 30.617435)
+
+[node name="rock_snow_307" parent="." unique_id=860875537 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.75464, 0.4029956, 30.617435)
+
+[node name="rock_snow_308" parent="." unique_id=420775877 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.34983, 0.4029956, 28.136536)
+
+[node name="rock_snow_309" parent="." unique_id=1266180614 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.34983, 0.4029956, 24.854645)
+
+[node name="rock_snow_310" parent="." unique_id=1103444522 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.04871, 0.4029956, 18.319689)
+
+[node name="rock_snow_311" parent="." unique_id=448951183 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.132805, 0.4029956, 18.319689)
+
+[node name="rock_snow_312" parent="." unique_id=713484221 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.132805, 0.4029956, 21.049221)
+
+[node name="rock_snow_313" parent="." unique_id=1921633620 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.062645, 0.4029956, 21.049221)
+
+[node name="rock_snow_314" parent="." unique_id=1788275852 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.062645, 0.4029956, 23.454165)
+
+[node name="rock_snow_315" parent="." unique_id=1710103107 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.46956, 0.4029956, 23.454165)
+
+[node name="rock_snow_316" parent="." unique_id=718386639 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.46956, 0.4029956, 16.081022)
+
+[node name="rock_snow_317" parent="." unique_id=1408966040 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.57006, 0.4029956, 16.081022)
+
+[node name="rock_snow_318" parent="." unique_id=236621808 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.57006, 0.4029956, 13.887272)
+
+[node name="rock_snow_319" parent="." unique_id=83701010 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.5419, 0.4029956, 12.483191)
+
+[node name="rock_snow_320" parent="." unique_id=1435026949 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.471985, 0.4672761, 8.345337)
+
+[node name="rock_snow_321" parent="." unique_id=530784935 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.83167, 0.4029956, 9.006718)
+
+[node name="rock_snow_322" parent="." unique_id=994311939 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.83167, 0.4029956, 5.0067177)
+
+[node name="rock_snow_323" parent="." unique_id=2078166478 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.71705, 0.4029956, 5.0067177)
+
+[node name="rock_snow_324" parent="." unique_id=421877330 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.61836, 0.4029956, 11.057204)
+
+[node name="rock_snow_325" parent="." unique_id=1170009661 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.4875, 0.2268095, 6.930158)
+
+[node name="rock_snow_326" parent="." unique_id=128593781 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.39514, 0.4029956, 6.788224)
+
+[node name="rock_snow_327" parent="." unique_id=2078609900 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.39514, 0.4029956, 0.55626154)
+
+[node name="rock_snow_328" parent="." unique_id=1639022072 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.39514, 0.4029956, -3.1877513)
+
+[node name="rock_snow_329" parent="." unique_id=1512236005 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.463066, 0.4029956, -3.1877513)
+
+[node name="rock_snow_330" parent="." unique_id=2144134267 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.463066, 0.4029956, 0.8122487)
+
+[node name="rock_snow_331" parent="." unique_id=2087369428 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.463066, 0.4029956, 2.8054957)
+
+[node name="rock_snow_332" parent="." unique_id=969647617 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.6439, 0.19135344, -6.2143035)
+
+[node name="rock_snow_333" parent="." unique_id=2130557519 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.245575, 0.4029956, -6.2835317)
+
+[node name="rock_snow_334" parent="." unique_id=1954388144 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.38654, 0.4029956, -8.713314)
+
+[node name="rock_snow_335" parent="." unique_id=1930812516 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.471954, 0.10213232, -4.678163)
+
+[node name="rock_snow_336" parent="." unique_id=2140859832 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.678856, 0.13663864, 33.31103)
+
+[node name="rock_snow_337" parent="." unique_id=296895733 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.799805, 0.13663864, 33.31103)
+
+[node name="rock_snow_338" parent="." unique_id=2139410234 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.77235, 0.13663864, 33.31103)
+
+[node name="rock_snow_339" parent="." unique_id=232441107 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.00005, 0.13663864, 30.617435)
+
+[node name="rock_snow_340" parent="." unique_id=1728724240 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.48471, 0.13663864, 30.617435)
+
+[node name="rock_snow_341" parent="." unique_id=1401354140 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.0799, 0.13663864, 28.136536)
+
+[node name="rock_snow_342" parent="." unique_id=568059780 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.0799, 0.13663864, 24.854645)
+
+[node name="rock_snow_343" parent="." unique_id=377699576 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.778786, 0.13663864, 18.319689)
+
+[node name="rock_snow_344" parent="." unique_id=2123729765 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.86288, 0.13663864, 18.319689)
+
+[node name="rock_snow_345" parent="." unique_id=1951580793 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.86288, 0.13663864, 21.049221)
+
+[node name="rock_snow_346" parent="." unique_id=609676253 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.79272, 0.13663864, 21.049221)
+
+[node name="rock_snow_347" parent="." unique_id=2118070922 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.79272, 0.13663864, 23.454165)
+
+[node name="rock_snow_348" parent="." unique_id=1387899951 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.19963, 0.13663864, 23.454165)
+
+[node name="rock_snow_349" parent="." unique_id=62374433 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.19963, 0.13663864, 16.081022)
+
+[node name="rock_snow_350" parent="." unique_id=651186050 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.30013, 0.13663864, 16.081022)
+
+[node name="rock_snow_351" parent="." unique_id=1398336687 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.30013, 0.13663864, 13.887272)
+
+[node name="rock_snow_352" parent="." unique_id=1007140815 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 119.27197, 0.13663864, 12.483191)
+
+[node name="rock_snow_353" parent="." unique_id=402024463 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.561745, 0.13663864, 9.006718)
+
+[node name="rock_snow_354" parent="." unique_id=1876917191 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.561745, 0.13663864, 5.0067177)
+
+[node name="rock_snow_355" parent="." unique_id=531539190 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.348434, 0.13663864, 11.057204)
+
+[node name="rock_snow_356" parent="." unique_id=1405155141 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 121.348434, 0.13663864, 2.954545)
+
+[node name="rock_snow_357" parent="." unique_id=294785322 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.12521, 0.13663864, 6.788224)
+
+[node name="rock_snow_358" parent="." unique_id=1418915866 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.12521, 0.13663864, 0.55626154)
+
+[node name="rock_snow_359" parent="." unique_id=1235776458 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 120.12521, 0.13663864, -3.1877513)
+
+[node name="rock_snow_360" parent="." unique_id=1504304316 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.19314, 0.13663864, -3.1877513)
+
+[node name="rock_snow_361" parent="." unique_id=1465711435 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.19314, 0.13663864, 0.8122487)
+
+[node name="rock_snow_362" parent="." unique_id=285440097 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.19314, 0.13663864, 2.8054957)
+
+[node name="rock_snow_363" parent="." unique_id=329735108 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.463066, 0.4029956, 0.8122487)
+
+[node name="rock_snow_364" parent="." unique_id=806793055 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.561745, 0.13663864, 5.0067177)
+
+[node name="rock_snow_365" parent="." unique_id=1465868795 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.707146, 0.4029956, 22.995792)
+
+[node name="rock_snow_366" parent="." unique_id=2027455760 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.707146, 0.4029956, 20.802042)
+
+[node name="rock_snow_367" parent="." unique_id=1833725015 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.75545, 0.4029956, 17.971973)
+
+[node name="rock_snow_368" parent="." unique_id=1994737898 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.43722, 0.13663864, 22.995792)
+
+[node name="rock_snow_369" parent="." unique_id=1441650981 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.43722, 0.13663864, 20.802042)
+
+[node name="Snow_Pile_Medium34" parent="." unique_id=142711586 instance=ExtResource("11_rpb50")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.87541, 0.6531949, 22.397148)
+
+[node name="rock_snow_387" parent="." unique_id=597854427 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.5033, 0.4029956, 25.921764)
+
+[node name="rock_snow_388" parent="." unique_id=484683277 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.5033, 0.4029956, 22.639874)
+
+[node name="rock_snow_389" parent="." unique_id=1103367280 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.20218, 0.4029956, 16.104918)
+
+[node name="rock_snow_390" parent="." unique_id=370581296 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.28625, 0.4029956, 16.104918)
+
+[node name="rock_snow_391" parent="." unique_id=356660195 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.28625, 0.4029956, 18.83445)
+
+[node name="rock_snow_392" parent="." unique_id=1242900256 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.2161, 0.4029956, 18.83445)
+
+[node name="rock_snow_393" parent="." unique_id=1210878557 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.30856, 0.44360232, 17.184267)
+
+[node name="rock_snow_394" parent="." unique_id=962152099 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.62302, 0.4029956, 21.239393)
+
+[node name="rock_snow_395" parent="." unique_id=1681197773 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.62302, 0.4029956, 13.866251)
+
+[node name="rock_snow_396" parent="." unique_id=1157648920 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.72351, 0.4029956, 13.866251)
+
+[node name="rock_snow_397" parent="." unique_id=1956661984 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.72351, 0.4029956, 11.672501)
+
+[node name="rock_snow_398" parent="." unique_id=36546911 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.69536, 0.4029956, 10.268419)
+
+[node name="rock_snow_399" parent="." unique_id=1475620378 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.62544, 0.4672761, 6.1305656)
+
+[node name="rock_snow_400" parent="." unique_id=1119198482 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.98514, 0.4029956, 6.7919464)
+
+[node name="rock_snow_401" parent="." unique_id=6746641 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.98514, 0.4029956, 2.7919464)
+
+[node name="rock_snow_402" parent="." unique_id=160905475 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.87051, 0.4029956, 2.7919464)
+
+[node name="rock_snow_403" parent="." unique_id=899052442 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.77182, 0.4029956, 8.842433)
+
+[node name="rock_snow_404" parent="." unique_id=1819276966 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.64096, 0.2268095, 4.715387)
+
+[node name="rock_snow_405" parent="." unique_id=48133811 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.5486, 0.4029956, 4.573453)
+
+[node name="rock_snow_406" parent="." unique_id=785192909 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.5486, 0.4029956, -1.6585097)
+
+[node name="rock_snow_407" parent="." unique_id=1837357090 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.5486, 0.4029956, -5.4025226)
+
+[node name="rock_snow_408" parent="." unique_id=109130930 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.61652, 0.4029956, -5.4025226)
+
+[node name="rock_snow_409" parent="." unique_id=567158818 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.61652, 0.4029956, -1.4025226)
+
+[node name="rock_snow_410" parent="." unique_id=1839429379 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.61652, 0.4029956, 0.59072447)
+
+[node name="rock_snow_411" parent="." unique_id=1799962241 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.23337, 0.13663864, 25.921764)
+
+[node name="rock_snow_412" parent="." unique_id=929680322 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.23337, 0.13663864, 22.639874)
+
+[node name="rock_snow_413" parent="." unique_id=1844667982 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.93225, 0.13663864, 16.104918)
+
+[node name="rock_snow_414" parent="." unique_id=1203198334 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.01633, 0.13663864, 16.104918)
+
+[node name="rock_snow_415" parent="." unique_id=2026162913 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.01633, 0.13663864, 18.83445)
+
+[node name="rock_snow_416" parent="." unique_id=1640867485 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.94617, 0.13663864, 18.83445)
+
+[node name="rock_snow_417" parent="." unique_id=1367674695 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.94617, 0.13663864, 21.239393)
+
+[node name="rock_snow_418" parent="." unique_id=1462609608 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.45358, 0.13663864, 13.866251)
+
+[node name="rock_snow_419" parent="." unique_id=1279284448 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.45358, 0.13663864, 11.672501)
+
+[node name="rock_snow_420" parent="." unique_id=1769149221 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.42543, 0.13663864, 10.268419)
+
+[node name="rock_snow_421" parent="." unique_id=1076814669 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.71521, 0.13663864, 6.7919464)
+
+[node name="rock_snow_422" parent="." unique_id=1227525696 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.71521, 0.13663864, 2.7919464)
+
+[node name="rock_snow_423" parent="." unique_id=1487491732 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.50189, 0.13663864, 8.842433)
+
+[node name="rock_snow_424" parent="." unique_id=1610216089 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.50189, 0.13663864, 0.73977375)
+
+[node name="rock_snow_425" parent="." unique_id=2010419002 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.27867, 0.13663864, 4.573453)
+
+[node name="rock_snow_426" parent="." unique_id=570484502 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.27867, 0.13663864, -1.6585097)
+
+[node name="rock_snow_427" parent="." unique_id=283431355 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.27867, 0.13663864, -5.4025226)
+
+[node name="rock_snow_428" parent="." unique_id=72311244 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.34659, 0.13663864, -5.4025226)
+
+[node name="rock_snow_429" parent="." unique_id=154005066 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.34659, 0.13663864, -1.4025226)
+
+[node name="rock_snow_430" parent="." unique_id=386525129 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.34659, 0.13663864, 0.59072447)
+
+[node name="rock_snow_431" parent="." unique_id=629901253 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.61652, 0.4029956, -1.4025226)
+
+[node name="rock_snow_432" parent="." unique_id=214180121 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.71521, 0.13663864, 2.7919464)
+
+[node name="rock_snow_433" parent="." unique_id=1215840793 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.8606, 0.4029956, 20.781021)
+
+[node name="rock_snow_434" parent="." unique_id=1007889550 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.8606, 0.4029956, 18.58727)
+
+[node name="rock_snow_435" parent="." unique_id=2032807244 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.9089, 0.4029956, 15.757202)
+
+[node name="rock_snow_436" parent="." unique_id=1347564432 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.59067, 0.13663864, 20.781021)
+
+[node name="rock_snow_437" parent="." unique_id=1633342313 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.59067, 0.13663864, 18.58727)
+
+[node name="rock_snow_438" parent="." unique_id=1130182670 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.8523, 0.13663864, 13.706717)
+
+[node name="rock_snow_439" parent="." unique_id=1516627555 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.8523, 0.13663864, 9.706717)
+
+[node name="rock_snow_440" parent="." unique_id=865278641 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.63898, 0.13663864, 15.757202)
+
+[node name="rock_snow_441" parent="." unique_id=535156525 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 147.48367, 0.13663864, 5.5122476)
+
+[node name="rock_snow_442" parent="." unique_id=1115193415 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 147.48367, 0.13663864, 7.505495)
+
+[node name="rock_snow_443" parent="." unique_id=618269486 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.8523, 0.13663864, 9.706717)
+
+[node name="rock_snow_444" parent="." unique_id=1553255139 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.81885, 0.38037872, 0.59072447)
+
+[node name="rock_snow_445" parent="." unique_id=327869480 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.35548, 0.13663864, -6.8929343)
+
+[node name="rock_snow_446" parent="." unique_id=2075126193 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 147.6229, 0.4029956, 12.615508)
+
+[node name="rock_snow_447" parent="." unique_id=1621329726 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.35297, 0.13663864, 12.615508)
+
+[node name="rock_snow_448" parent="." unique_id=450395971 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 147.6797, 0.4029956, 28.402664)
+
+[node name="rock_snow_449" parent="." unique_id=881710855 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.2749, 0.4029956, 25.921764)
+
+[node name="rock_snow_450" parent="." unique_id=426874915 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.2749, 0.4029956, 22.639874)
+
+[node name="rock_snow_451" parent="." unique_id=1235913931 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.97379, 0.4029956, 16.104918)
+
+[node name="rock_snow_452" parent="." unique_id=1744272446 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.05786, 0.4029956, 16.104918)
+
+[node name="rock_snow_453" parent="." unique_id=1130517986 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.05786, 0.4029956, 18.83445)
+
+[node name="rock_snow_454" parent="." unique_id=1447544455 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.9877, 0.4029956, 18.83445)
+
+[node name="rock_snow_455" parent="." unique_id=2092793962 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.9877, 0.4029956, 21.239393)
+
+[node name="rock_snow_456" parent="." unique_id=316021061 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.4934, 0.6876329, 26.352804)
+
+[node name="rock_snow_457" parent="." unique_id=1344664560 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.39462, 0.4029956, 13.866251)
+
+[node name="rock_snow_458" parent="." unique_id=37230684 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.49512, 0.4029956, 13.866251)
+
+[node name="rock_snow_459" parent="." unique_id=1440628375 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.49512, 0.4029956, 11.672501)
+
+[node name="rock_snow_460" parent="." unique_id=857570530 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.46696, 0.4029956, 10.268419)
+
+[node name="rock_snow_461" parent="." unique_id=222580726 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.39705, 0.4672761, 6.1305656)
+
+[node name="rock_snow_462" parent="." unique_id=1602217701 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.75674, 0.4029956, 6.7919464)
+
+[node name="rock_snow_463" parent="." unique_id=1123357256 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.75674, 0.4029956, 2.7919464)
+
+[node name="rock_snow_464" parent="." unique_id=1313597868 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.64212, 0.4029956, 2.7919464)
+
+[node name="rock_snow_465" parent="." unique_id=636258849 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.54343, 0.4029956, 8.842433)
+
+[node name="rock_snow_466" parent="." unique_id=244113033 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.3202, 0.4029956, 4.573453)
+
+[node name="Snowball_Stack25" parent="." unique_id=725005112 instance=ExtResource("8_lhw3q")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 147.74026, -11.562868, 9.074593)
+
+[node name="rock_snow_592" parent="." unique_id=1656166275 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.97922, 0.13663864, -1.3857408)
+
+[node name="rock_snow_593" parent="." unique_id=1147845934 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.07693, 0.4029956, 0.6942439)
+
+[node name="rock_snow_594" parent="." unique_id=1349758943 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.62532, 0.4029956, -3.574736)
+
+[node name="rock_snow_467" parent="." unique_id=1926765729 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.3202, 0.4029956, -1.6585097)
+
+[node name="rock_snow_468" parent="." unique_id=660784519 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.3202, 0.4029956, -5.4025226)
+
+[node name="rock_snow_469" parent="." unique_id=2111852922 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.40977, 0.13663864, 28.402664)
+
+[node name="rock_snow_470" parent="." unique_id=1498143346 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.00497, 0.13663864, 25.921764)
+
+[node name="rock_snow_471" parent="." unique_id=84080961 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.00497, 0.13663864, 22.639874)
+
+[node name="rock_snow_472" parent="." unique_id=1950969469 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.70386, 0.13663864, 16.104918)
+
+[node name="rock_snow_473" parent="." unique_id=1146331376 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.78793, 0.13663864, 16.104918)
+
+[node name="rock_snow_474" parent="." unique_id=496370125 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.78793, 0.13663864, 18.83445)
+
+[node name="rock_snow_475" parent="." unique_id=350532517 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.71777, 0.13663864, 18.83445)
+
+[node name="rock_snow_476" parent="." unique_id=1046445070 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.71777, 0.13663864, 21.239393)
+
+[node name="rock_snow_477" parent="." unique_id=825630492 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.1247, 0.13663864, 21.239393)
+
+[node name="rock_snow_478" parent="." unique_id=1536296963 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.1247, 0.13663864, 13.866251)
+
+[node name="rock_snow_479" parent="." unique_id=2109544897 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.22519, 0.13663864, 13.866251)
+
+[node name="rock_snow_480" parent="." unique_id=1195916639 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.22519, 0.13663864, 11.672501)
+
+[node name="rock_snow_481" parent="." unique_id=648809678 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.19704, 0.13663864, 10.268419)
+
+[node name="rock_snow_482" parent="." unique_id=109924931 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.48682, 0.13663864, 6.7919464)
+
+[node name="rock_snow_483" parent="." unique_id=1822797705 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.48682, 0.13663864, 2.7919464)
+
+[node name="rock_snow_484" parent="." unique_id=1391821502 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.2735, 0.13663864, 8.842433)
+
+[node name="rock_snow_485" parent="." unique_id=2057289786 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.2735, 0.13663864, 0.73977375)
+
+[node name="rock_snow_486" parent="." unique_id=763020108 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.05028, 0.13663864, 4.573453)
+
+[node name="rock_snow_487" parent="." unique_id=1677325730 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.05028, 0.13663864, -1.6585097)
+
+[node name="rock_snow_488" parent="." unique_id=1202094382 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.05028, 0.13663864, -5.4025226)
+
+[node name="rock_snow_489" parent="." unique_id=1826408183 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.1182, 0.13663864, -5.4025226)
+
+[node name="rock_snow_490" parent="." unique_id=1302240658 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.1182, 0.13663864, -1.4025226)
+
+[node name="rock_snow_491" parent="." unique_id=323382186 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.1182, 0.13663864, 0.59072447)
+
+[node name="rock_snow_492" parent="." unique_id=832238619 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.48682, 0.13663864, 2.7919464)
+
+[node name="rock_snow_493" parent="." unique_id=1532666222 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.36227, 0.13663864, 20.781021)
+
+[node name="rock_snow_494" parent="." unique_id=473322320 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 148.36227, 0.13663864, 18.58727)
+
+[node name="rock_snow_370" parent="." unique_id=1275498075 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.69883, 0.13663864, 15.921488)
+
+[node name="rock_snow_371" parent="." unique_id=2142772789 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.69883, 0.13663864, 11.921488)
+
+[node name="rock_snow_372" parent="." unique_id=40141872 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.48552, 0.13663864, 17.971973)
+
+[node name="rock_snow_373" parent="." unique_id=1223553383 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.33022, 0.13663864, 7.727019)
+
+[node name="rock_snow_374" parent="." unique_id=67231091 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.33022, 0.13663864, 9.720266)
+
+[node name="rock_snow_375" parent="." unique_id=1719992384 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.69883, 0.13663864, 11.921488)
+
+[node name="rock_snow_376" parent="." unique_id=2065097108 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.66538, 0.38037872, 2.8054957)
+
+[node name="rock_snow_377" parent="." unique_id=932238253 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.58195, 0.13663864, 0.43157673)
+
+[node name="rock_snow_378" parent="." unique_id=1175088996 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.21335, 0.13663864, -1.7696452)
+
+[node name="rock_snow_379" parent="." unique_id=698110192 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 123.19314, 0.13663864, -6.2835317)
+
+[node name="rock_snow_380" parent="." unique_id=612008722 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.97565, 0.13663864, -6.2835317)
+
+[node name="rock_snow_381" parent="." unique_id=1633519743 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.1166, 0.13663864, -8.713314)
+
+[node name="rock_snow_382" parent="." unique_id=972345700 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.20203, 0.13663864, -4.678163)
+
+[node name="rock_snow_515" parent="." unique_id=2102972441 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.89548, 0.4029956, -6.978849)
+
+[node name="rock_snow_516" parent="." unique_id=1240366910 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.9634, 0.4029956, -6.978849)
+
+[node name="rock_snow_517" parent="." unique_id=1124585490 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 129.14424, 0.19135344, -10.005402)
+
+[node name="rock_snow_518" parent="." unique_id=1249809979 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.74591, 0.4029956, -10.074629)
+
+[node name="rock_snow_519" parent="." unique_id=1770638554 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.74591, 0.4029956, -14.700956)
+
+[node name="rock_snow_520" parent="." unique_id=180613493 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.81857, 0.4029956, -12.504412)
+
+[node name="rock_snow_521" parent="." unique_id=463246709 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135.88686, 0.4029956, -12.504412)
+
+[node name="rock_snow_522" parent="." unique_id=1089305765 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.58774, 0.4029956, -10.667503)
+
+[node name="rock_snow_523" parent="." unique_id=1485597846 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.97229, 0.10213232, -8.469261)
+
+[node name="rock_snow_524" parent="." unique_id=516620148 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.62555, 0.13663864, -6.978849)
+
+[node name="rock_snow_525" parent="." unique_id=818834286 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.69347, 0.13663864, -6.978849)
+
+[node name="rock_snow_526" parent="." unique_id=1970333660 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.9836, 0.4029956, -7.55399)
+
+[node name="rock_snow_527" parent="." unique_id=1305986567 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.69347, 0.13663864, -10.074629)
+
+[node name="rock_snow_528" parent="." unique_id=326534976 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.47598, 0.13663864, -10.074629)
+
+[node name="rock_snow_529" parent="." unique_id=1127505694 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.47598, 0.13663864, -14.700956)
+
+[node name="rock_snow_530" parent="." unique_id=472708594 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.548645, 0.13663864, -12.504412)
+
+[node name="rock_snow_531" parent="." unique_id=698231105 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.61693, 0.13663864, -12.504412)
+
+[node name="rock_snow_532" parent="." unique_id=783966499 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.31781, 0.13663864, -14.142803)
+
+[node name="rock_snow_533" parent="." unique_id=1482238639 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.31781, 0.13663864, -10.667503)
+
+[node name="rock_snow_534" parent="." unique_id=820646655 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.70236, 0.13663864, -8.469261)
+
+[node name="rock_snow_535" parent="." unique_id=1471968973 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.40353, 0.13663864, -7.7275405)
+
+[node name="rock_snow_536" parent="." unique_id=465905106 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.66708, 0.4029956, -6.978849)
+
+[node name="rock_snow_537" parent="." unique_id=1513827056 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.735, 0.4029956, -6.978849)
+
+[node name="rock_snow_538" parent="." unique_id=1625041518 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.91585, 0.19135344, -10.005402)
+
+[node name="rock_snow_539" parent="." unique_id=748214957 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.51752, 0.4029956, -10.074629)
+
+[node name="rock_snow_540" parent="." unique_id=448461002 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.65848, 0.4029956, -12.504412)
+
+[node name="rock_snow_541" parent="." unique_id=928240030 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.7439, 0.10213232, -8.469261)
+
+[node name="rock_snow_542" parent="." unique_id=355226317 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.39716, 0.13663864, -6.978849)
+
+[node name="rock_snow_548" parent="." unique_id=78699967 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.73901, 0.55590343, -7.7198367)
+
+[node name="rock_snow_549" parent="." unique_id=1406601313 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.80693, 0.55590343, -7.7198367)
+
+[node name="rock_snow_550" parent="." unique_id=2089907714 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.58945, 0.55590343, -10.815618)
+
+[node name="rock_snow_551" parent="." unique_id=1462603835 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.58945, 0.55590343, -15.441944)
+
+[node name="rock_snow_552" parent="." unique_id=730152995 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.7304, 0.55590343, -13.245399)
+
+[node name="rock_snow_553" parent="." unique_id=1210756323 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.43127, 0.55590343, -14.883791)
+
+[node name="rock_snow_554" parent="." unique_id=551555845 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.43127, 0.55590343, -11.40849)
+
+[node name="rock_snow_555" parent="." unique_id=829427067 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.81583, 0.25504017, -9.210248)
+
+[node name="rock_snow_556" parent="." unique_id=226693669 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.537, 0.2895465, -7.7198367)
+
+[node name="rock_snow_557" parent="." unique_id=1794917645 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.82713, 0.55590343, -8.294978)
+
+[node name="rock_snow_558" parent="." unique_id=1267256959 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.92583, 0.2895465, -4.1005087)
+
+[node name="rock_snow_559" parent="." unique_id=789701965 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.5572, 0.2895465, -6.3017306)
+
+[node name="rock_snow_560" parent="." unique_id=1680791795 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.537, 0.2895465, -10.815618)
+
+[node name="rock_snow_561" parent="." unique_id=348395770 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.31952, 0.2895465, -10.815618)
+
+[node name="rock_snow_562" parent="." unique_id=1656754876 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 138.31952, 0.2895465, -15.441944)
+
+[node name="rock_snow_563" parent="." unique_id=1249524085 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.46046, 0.2895465, -13.245399)
+
+[node name="rock_snow_564" parent="." unique_id=725974232 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.16135, 0.2895465, -14.883791)
+
+[node name="rock_snow_565" parent="." unique_id=1474148446 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.16135, 0.2895465, -11.40849)
+
+[node name="rock_snow_566" parent="." unique_id=1867729763 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.5459, 0.2895465, -9.210248)
+
+[node name="rock_snow_567" parent="." unique_id=342060378 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.517, 0.55590343, -13.094855)
+
+[node name="rock_snow_568" parent="." unique_id=1270714257 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.46455, 0.2895465, -5.372748)
+
+[node name="rock_snow_569" parent="." unique_id=1177609048 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.24707, 0.2895465, -8.468528)
+
+[node name="rock_snow_570" parent="." unique_id=1600904884 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.51062, 0.55590343, -7.7198367)
+
+[node name="rock_snow_571" parent="." unique_id=1610365893 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.57854, 0.55590343, -7.7198367)
+
+[node name="rock_snow_572" parent="." unique_id=925176205 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.57854, 0.55590343, -3.7198367)
+
+[node name="rock_snow_573" parent="." unique_id=718214517 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.75938, 0.3442613, -10.746388)
+
+[node name="rock_snow_574" parent="." unique_id=806207515 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.36105, 0.55590343, -10.815618)
+
+[node name="rock_snow_575" parent="." unique_id=186411878 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.50201, 0.55590343, -13.245399)
+
+[node name="rock_snow_576" parent="." unique_id=1323158738 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.58743, 0.25504017, -9.210248)
+
+[node name="rock_snow_577" parent="." unique_id=633822325 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.24069, 0.2895465, -7.7198367)
+
+[node name="rock_snow_578" parent="." unique_id=26044739 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.30861, 0.2895465, -7.7198367)
+
+[node name="rock_snow_579" parent="." unique_id=1842834704 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.30861, 0.2895465, -3.7198367)
+
+[node name="rock_snow_580" parent="." unique_id=1126144432 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 140.57854, 0.55590343, -3.7198367)
+
+[node name="rock_snow_581" parent="." unique_id=325341128 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 144.32883, 0.2895465, -6.3017306)
+
+[node name="rock_snow_582" parent="." unique_id=1540308266 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 139.30861, 0.2895465, -10.815618)
+
+[node name="rock_snow_583" parent="." unique_id=1073909479 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 141.09113, 0.2895465, -10.815618)
+
+[node name="rock_snow_584" parent="." unique_id=1690015474 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.23207, 0.2895465, -13.245399)
+
+[node name="rock_snow_585" parent="." unique_id=1599396911 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 142.3175, 0.2895465, -9.210248)
+
+[node name="rock_snow_586" parent="." unique_id=1093580939 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.01096, 0.55590343, -11.510934)
+
+[node name="rock_snow_587" parent="." unique_id=145795748 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 145.25972, 0.3442613, -14.537487)
+
+[node name="rock_snow_588" parent="." unique_id=777702677 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 143.74103, 0.2895465, -11.510934)
+
+[node name="rock_snow_589" parent="." unique_id=684625246 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.80894, 0.2895465, -11.510934)
+
+[node name="rock_snow_590" parent="." unique_id=1791805105 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.80894, 0.2895465, -14.606714)
+
+[node name="rock_snow_591" parent="." unique_id=299282356 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 146.51263, 0.2895465, -11.510934)
+
+[node name="rock_snow_543" parent="." unique_id=2057240276 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.46507, 0.13663864, -6.978849)
+
+[node name="rock_snow_544" parent="." unique_id=868230954 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.46507, 0.13663864, -10.074629)
+
+[node name="rock_snow_545" parent="." unique_id=35991290 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 135.24759, 0.13663864, -10.074629)
+
+[node name="rock_snow_546" parent="." unique_id=1505636304 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 137.38853, 0.13663864, -12.504412)
+
+[node name="rock_snow_547" parent="." unique_id=1638484362 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 136.47397, 0.13663864, -8.469261)
+
+[node name="rock_snow_383" parent="." unique_id=2067472036 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 126.19952, 0.13663864, 14.830279)
+
+[node name="rock_snow_384" parent="." unique_id=551473595 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.79507, 0.13663864, 38.779568)
+
+[node name="rock_snow_385" parent="." unique_id=556746724 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 122.80861, 0.13663864, 36.268597)
+
+[node name="rock_snow_386" parent="." unique_id=946003981 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 124.678856, 0.13663864, 36.268597)
+
+[node name="rock_snow_495" parent="." unique_id=1006371296 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.89261, 0.4029956, 38.779568)
+
+[node name="rock_snow_496" parent="." unique_id=1171149459 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.90614, 0.4029956, 36.268597)
+
+[node name="rock_snow_497" parent="." unique_id=1847820396 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.7764, 0.4029956, 36.268597)
+
+[node name="rock_snow_498" parent="." unique_id=412901592 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.54129, 0.10022926, 36.54213)
+
+[node name="rock_snow_499" parent="." unique_id=1820821087 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.27136, 0.13663864, 36.54213)
+
+[node name="rock_snow_500" parent="." unique_id=413445278 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 129.50647, 0.13663864, 36.268597)
+
+[node name="rock_snow_501" parent="." unique_id=456627930 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.67775, 0.4029956, 36.268597)
+
+[node name="rock_snow_502" parent="." unique_id=379992070 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.39429, 0.13663864, 38.779568)
+
+[node name="rock_snow_503" parent="." unique_id=1453386779 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.40782, 0.13663864, 36.268597)
+
+[node name="rock_snow_504" parent="." unique_id=2067140497 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.27808, 0.13663864, 36.268597)
+
+[node name="rock_snow_505" parent="." unique_id=378153289 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.89261, 0.4029956, 31.077564)
+
+[node name="rock_snow_506" parent="." unique_id=34928384 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.90614, 0.4029956, 28.566593)
+
+[node name="rock_snow_507" parent="." unique_id=657512908 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.7764, 0.4029956, 28.566593)
+
+[node name="rock_snow_508" parent="." unique_id=942617712 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.54129, 0.10022926, 28.840126)
+
+[node name="rock_snow_509" parent="." unique_id=1588729646 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.27136, 0.13663864, 28.840126)
+
+[node name="rock_snow_510" parent="." unique_id=1583043517 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 129.50647, 0.13663864, 28.566593)
+
+[node name="rock_snow_511" parent="." unique_id=1353753712 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 131.67775, 0.4029956, 28.566593)
+
+[node name="rock_snow_512" parent="." unique_id=283926712 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.39429, 0.13663864, 31.077564)
+
+[node name="rock_snow_513" parent="." unique_id=1353770753 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.40782, 0.13663864, 28.566593)
+
+[node name="rock_snow_514" parent="." unique_id=961385149 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.27808, 0.13663864, 28.566593)
+
+[node name="rock_snow_270" parent="." unique_id=1260300194 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.1648, 0.4029956, 32.553925)
+
+[node name="rock_snow_271" parent="." unique_id=1471946288 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.1648, 0.4029956, 30.042953)
+
+[node name="rock_snow_272" parent="." unique_id=763696088 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 129.15599, 0.4029956, 27.085388)
+
+[node name="rock_snow_273" parent="." unique_id=1515981656 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.12853, 0.4029956, 27.085388)
+
+[node name="rock_snow_274" parent="." unique_id=98103253 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.12853, 0.4029956, 30.272175)
+
+[node name="rock_snow_275" parent="." unique_id=1114846945 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.35623, 0.4029956, 24.391792)
+
+[node name="rock_snow_276" parent="." unique_id=1546986619 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.8409, 0.4029956, 24.391792)
+
+[node name="rock_snow_277" parent="." unique_id=1765204769 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.4361, 0.4029956, 21.910892)
+
+[node name="rock_snow_278" parent="." unique_id=1879666562 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.76512, 0.13663864, 27.085388)
+
+[node name="rock_snow_289" parent="." unique_id=1023211724 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 132.84718, 0.4029956, 30.042953)
+
+[node name="rock_snow_290" parent="." unique_id=1936296127 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.44751, 0.13663864, 27.085388)
+
+[node name="rock_snow_286" parent="." unique_id=494692892 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.34277, 0.4029956, 24.538721)
+
+[node name="rock_snow_287" parent="." unique_id=481538957 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 133.33397, 0.4029956, 21.581156)
+
+[node name="rock_snow_288" parent="." unique_id=1502222050 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 134.9431, 0.13663864, 21.581156)
+
+[node name="rock_snow_279" parent="." unique_id=372533922 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.88606, 0.13663864, 27.085388)
+
+[node name="rock_snow_280" parent="." unique_id=1566846051 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.08631, 0.13663864, 24.391792)
+
+[node name="rock_snow_281" parent="." unique_id=315750854 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 129.57097, 0.13663864, 24.391792)
+
+[node name="rock_snow_282" parent="." unique_id=92400111 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 127.16616, 0.13663864, 21.910892)
+
+[node name="rock_snow_283" parent="." unique_id=1573911770 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.89487, 0.13663864, 32.553925)
+
+[node name="rock_snow_284" parent="." unique_id=225464159 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 128.89487, 0.13663864, 30.042953)
+
+[node name="rock_snow_285" parent="." unique_id=1996239613 instance=ExtResource("16_q7fx0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 130.76512, 0.13663864, 30.042953)
